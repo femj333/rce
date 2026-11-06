@@ -1,0 +1,9 @@
+{
+  "apis": [
+    "fs.readFile",
+    "fs.writeFile",
+    "fs.open",
+    "child_process.exec",
+    "net.connect"
+  ]
+}
