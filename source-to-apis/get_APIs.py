@@ -1,7 +1,9 @@
 '''
-USAGE: python3 <callgraph to analyze> -f (optional, writes results to apis.txt instead of stdout)
+USAGE: python3 -ast <single json to analyze> -dir <dir to recursively analyze>
 
-OUTPUT: comma separated list of of node APIs extracted from call graphs
+OUTPUT: apis.json, json of used apis
+
+NOTE: must be run with "node_native_apis.txt" in working dir
 '''
 
 import json
