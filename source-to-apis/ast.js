@@ -1,4 +1,6 @@
-const parse = require("@babel/parser");
+//npm install esgraph esprima
+
+const parse = require("esprima");
 const fs = require("fs")
 
 const filename = process.argv[2]
@@ -14,9 +16,9 @@ catch (err){
 }
 
 //parse into ast
-const ast = parse.parse(code, {
-  sourceType: "unambiguous",
-  plugins: ["jsx"],
+const ast = parse.parseScript(code, {
+    range: true,
+    loc: true,
 });
 
 //format as json and write to file
@@ -24,3 +26,5 @@ const ast_json = JSON.stringify(ast, null, 2)
 fs.writeFileSync("ast.json", ast_json)
 
 console.log("AST saved to ast.json")
+
+

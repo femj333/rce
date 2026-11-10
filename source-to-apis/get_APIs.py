@@ -94,8 +94,6 @@ if args.directory is not None:
 
 all_apis = set()
 
-print(files)
-
 for file in files:
     with open(file, "r") as current:
             ast = json.load(current)

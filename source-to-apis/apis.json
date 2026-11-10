@@ -1,1 +1,1 @@
-{"apis": ["fs.readFile"]}
+{"apis": ["fs.writeFileSync"]}
