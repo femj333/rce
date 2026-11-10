@@ -13,7 +13,8 @@ import pathlib
 
 #should I just hardcode this list?
 native_modules = []
-with open("node_native_apis.txt", "r") as api_file:
+BASE_DIR = pathlib.Path(__file__).resolve().parent
+with open(BASE_DIR/"node_native_apis.txt", "r") as api_file:
     native_apis = api_file.read()
     native_modules = native_apis.split("\n")[:-1]
 
