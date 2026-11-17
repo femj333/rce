@@ -1,8 +1,8 @@
 """ Normalizes CFG JSON emitted by cfg.js into DFA-ready states
 
 Usage:
-    python -m automata.cfg_adapter --input <input>.json --output <output>.dfa.json
-    python -m automata.cfg_adapter --input cfg.json --output global.dfa.json
+    python -m enforcement.cfg_adapter --input <input>.json --output <output>.dfa.json
+    python -m enforcement.cfg_adapter --input cfg.json --output global.dfa.json
 
 """
 from __future__ import annotations
