@@ -1,0 +1,11 @@
+fem@FemsLaptop:~/probetest$ ./run-tests.sh
+Running test A: Native Function Monitoring
+baseline (script makes no calls):
+== node  ==
+        breakpoint already hit 20000 times
+== node --jitless ==
+        breakpoint already hit 20000 times
+== node --always-sparkplug ==
+        breakpoint already hit 20000 times
+== node --no-opt ==
+        breakpoint already hit 20000 times
