@@ -14,10 +14,15 @@ using v8::Value;
 static char g_last[1024];
 static volatile long g_sink = 0;
 
+// empty native function for baseline measurement of cost of making native function call w/o stack inspection
 void Bare(const FunctionCallbackInfo<Value>& args) {}
 
+// collects function name, script name, line number, converts into readable string like:
+// existsSync@node:fs:42 < handleRequest@app.js:42
 static void CaptureStr(const FunctionCallbackInfo<Value>& args, int depth) {
     Isolate* isolate = args.GetIsolate();
+    // asks v8 to retrieve current JS call stack
+    // depth controls how many frames (frame is one function in the call stack)
     Local<StackTrace> st = StackTrace::CurrentStackTrace(isolate, depth);
     int n = st->GetFrameCount();
     size_t off = 0;
@@ -25,14 +30,19 @@ static void CaptureStr(const FunctionCallbackInfo<Value>& args, int depth) {
 
     for (int i = 0; i < n && off < sizeof(g_last) - 1; i++) {
         Local<StackFrame> f = st->GetFrame(isolate, i);
+        // gets JS function name
         String::Utf8Value fn(isolate, f->GetFunctionName());
+        // gets source file name
         String::Utf8Value sc(isolate, f->GetScriptName());
+        // formats to readable text
         off += snprintf(g_last + off, sizeof(g_last) - off, "%s%s@%s:%d",
                         i > " < " : "", *fn ? *fn : "?", *sc ? *sc : "?",
-                        f->GetLineNumber());
+                        f->GetLineNumber()); // gets line number
     }
 }
 
+// collects numerical identifiers (script id, line number, column number) instead of converting info into readable
+// strings
 void CaptureIds(const FunctionCallbackInfo<Value>& args, int depth) {
     Isolate* isolate = args.GetIsolate();
     Local<StackTrace> st = StackTrace::CurrentStackTrace(isolate, depth);
@@ -44,10 +54,12 @@ void CaptureIds(const FunctionCallbackInfo<Value>& args, int depth) {
     }
 }
 
+// captures 1 frame
 void CaptureIds1(const FunctionCallbackInfo<Value>& args) {
     CaptureIds(args, 1);
 }
 
+// captures 3 frames
 void CaptureIds3(const FunctionCallbackInfo<Value>& args) {
     CaptureIds(args, 3);
 }
