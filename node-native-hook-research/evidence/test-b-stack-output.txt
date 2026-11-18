@@ -1,0 +1,41 @@
+== addon.cc | node ==
+capture  2951.8 ns/call
+bare     11.6 ns/call
+capture  2979.6 ns/call
+last: inner@/home/fem/addontest/ctx.js:2 < outer@/home/fem/addontest/ctx.js:3 < bench@/home/fem/addontest/ctx.js:7
+== addon.cc | node --jitless==
+capture  2958.4 ns/call
+bare     47.9 ns/call
+capture  3153.2 ns/call
+last: inner@/home/fem/addontest/ctx.js:2 < outer@/home/fem/addontest/ctx.js:3 < bench@/home/fem/addontest/ctx.js:7
+== addon.cc | node --no-opt==
+capture  3037.8 ns/call
+bare     8.6 ns/call
+capture  3041.5 ns/call
+last: inner@/home/fem/addontest/ctx.js:2 < outer@/home/fem/addontest/ctx.js:3 < bench@/home/fem/addontest/ctx.js:7
+== addon.cc | node --always-sparkplug==
+capture  3399.4 ns/call
+bare     12.4 ns/call
+capture  3388.7 ns/call
+last: inner@/home/fem/addontest/ctx.js:2 < outer@/home/fem/addontest/ctx.js:3 < bench@/home/fem/addontest/ctx.js:7
+
+== addon2.cc | node ==
+ids1     1084.3 ns/call
+ids3     1862.1 ns/call
+str3     2935.4 ns/call
+exists   677.8 ns/call
+== addon2.cc | node --jitless==
+ids1     720.6 ns/call
+ids3     1628.0 ns/call
+str3     2748.2 ns/call
+exists   1454.3 ns/call
+== addon2.cc | node --no-opt==
+ids1     1282.0 ns/call
+ids3     2076.4 ns/call
+str3     3448.7 ns/call
+exists   890.4 ns/call
+== addon2.cc | node --always-sparkplug==
+ids1     1117.0 ns/call
+ids3     2252.9 ns/call
+str3     3603.9 ns/call
+exists   721.5 ns/call
