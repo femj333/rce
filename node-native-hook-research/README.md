@@ -17,9 +17,7 @@ function and source names. JS function names and source locations could be retri
 stack inspection introduced some measurable overhead.
 
 ## V8 Hook Investigation
-Examines V8's API callback implementation, including `CallApiCallback`, `Generate_CallApiCallbackImpl`, and 
-`CallApiFunctionAndReturn`. TurboFan and Maglev generated code experiments investigate whether optimized JS API calls
-reach the same callback builtin.
+Contains Python script that automatically inserts changes into V8 source files
 
 ## Current Limitations
 - GDb results don't establish the performance overhead of kernel uprobes or SystemTap

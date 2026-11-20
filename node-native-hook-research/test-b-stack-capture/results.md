@@ -57,7 +57,7 @@ inner@ctx.js:2 < outer@ctx.js:3 < bench@ctx.js:7
 ### addon2.cc: Numeric and Readable Stack Capture
 | Execution Mode | IDs 1 Frame (ns/call) | IDs 3 Frames (ns/call) | String 3 Frames (ns/call) | existsSync (ns/call) |
 | --- | --- | --- |---|---|
-| Default | 1,084.3 | 1,8621.1 | 2,935.4 | 677.8 |
+| Default | 1,084.3 | 1,862.1 | 2,935.4 | 677.8 |
 | JITless | 720.6 | 1,628.0 | 2,748.2 | 1,454.3 |
 | Sparkplug | 1,282.0 | 2,076.4 | 3,448.7 | 890.4 |
 | No optimization | 1,117.0 | 2,252.9 | 3,603.9 | 721.5 |
