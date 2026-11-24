@@ -41,10 +41,10 @@ static void EmitApiBoundaryHook(MacroAssembler* masm, Register function_address,
     using ER = ExternalReference;
     
     // save registers
-    Register saved[4];
+    Register saved[4] = {no_reg, no_reg, no_reg, no_reg};
     int count = 0;
     
-    auto add [&](Register r) {
+    auto add = [&](Register r) {
         if (!r.is_valid()) return;
         
         for (int i = 0; i < count; i++) {
@@ -63,20 +63,20 @@ static void EmitApiBoundaryHook(MacroAssembler* masm, Register function_address,
     
     // push an even number of words for stack alignment
     const bool pad = (count % 2) != 0;
-    for (int i = 0; i < count; i++) __Push(saved[i]);
-    if (pad) __Push(saved[0])
+    for (int i = 0; i < count; i++) __ Push(saved[i]);
+    if (pad) __ Push(saved[0]);
     
     // move callback address into rdi
-    __Move(kCArgRegs[0], function_address);
+    __ Move(kCArgRegs[0], function_address);
     
     // call the hook
-    __Call(ER::api_boundary_hook());
+    __ Call(ER::api_boundary_hook());
     
     // remove padding register if added
-    if (pad) __Pop(saved[0]);
+    if (pad) __ Pop(saved[0]);
     
     // restore saved registers
-    for (int i = count - 1; i >= 0; i--) __Pop(saved[i]);
+    for (int i = count - 1; i >= 0; i--) __ Pop(saved[i]);
 }
     
 '''
@@ -161,7 +161,7 @@ if not anchor3:
 
 # insert external reference
 erh = (erh[:anchor3.start()]
-       + '  V(api_boundary_hook, "ApiBoundaryHook"                                      \\\n'
+       + '  V(api_boundary_hook, "ApiBoundaryHook")                                      \\\n'
        + erh[anchor3.start():])
 
 # --- external-reference.cc ---
