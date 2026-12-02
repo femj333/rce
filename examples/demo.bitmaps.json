@@ -1,0 +1,119 @@
+{
+  "format": "dfa-syscall-bitmaps-v1",
+  "architecture": "x86_64",
+  "bitmap_bits": 512,
+  "byte_order": "syscall n -> byte[n//8], bit[n%8] (LSB first)",
+  "initial_state": "q0",
+  "transitions": [
+    {
+      "from": "q0",
+      "event": "edge:0:1:0",
+      "to": "q1",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 0
+    },
+    {
+      "from": "q1",
+      "event": "edge:1:5:0",
+      "to": "q5",
+      "cfg_edge_type": "false",
+      "cfg_edge_index": 1
+    },
+    {
+      "from": "q1",
+      "event": "edge:1:2:0",
+      "to": "q2",
+      "cfg_edge_type": "true",
+      "cfg_edge_index": 2
+    },
+    {
+      "from": "q2",
+      "event": "edge:2:4:0",
+      "to": "q4",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 3
+    },
+    {
+      "from": "q2",
+      "event": "edge:2:3:0",
+      "to": "q3",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 4
+    },
+    {
+      "from": "q3",
+      "event": "edge:3:4:0",
+      "to": "q4",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 5
+    },
+    {
+      "from": "q5",
+      "event": "edge:5:4:0",
+      "to": "q4",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 6
+    },
+    {
+      "from": "q5",
+      "event": "edge:5:3:0",
+      "to": "q3",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 7
+    }
+  ],
+  "states": {
+    "q0": {
+      "mapping_status": "partial",
+      "bitmap_hex": null,
+      "syscall_count": null,
+      "errors": [
+        "State does not have a resolved syscall list"
+      ]
+    },
+    "q1": {
+      "mapping_status": "no_candidate",
+      "bitmap_hex": null,
+      "syscall_count": null,
+      "errors": [
+        "State does not have a resolved syscall list"
+      ]
+    },
+    "q2": {
+      "mapping_status": "resolved",
+      "bitmap_hex": "ff7f1d1380f6dbd00001880041000000020000000000000000050000b00300804000020200090800001000000000000000000000000000000000000000000000",
+      "syscall_count": 59,
+      "errors": []
+    },
+    "q3": {
+      "mapping_status": "unresolved",
+      "bitmap_hex": null,
+      "syscall_count": null,
+      "errors": [
+        "State does not have a resolved syscall list"
+      ]
+    },
+    "q4": {
+      "mapping_status": "no_candidate",
+      "bitmap_hex": null,
+      "syscall_count": null,
+      "errors": [
+        "State does not have a resolved syscall list"
+      ]
+    },
+    "q5": {
+      "mapping_status": "unresolved",
+      "bitmap_hex": null,
+      "syscall_count": null,
+      "errors": [
+        "State does not have a resolved syscall list"
+      ]
+    }
+  },
+  "enforcement_ready": false,
+  "summary": {
+    "states_total": 6,
+    "states_compiled": 1,
+    "states_skipped": 5
+  }
+}
