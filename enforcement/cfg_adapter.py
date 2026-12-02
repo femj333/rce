@@ -11,6 +11,7 @@ import argparse
 import json
 from collections import Counter, defaultdict, deque
 from pathlib import Path
+import struct
 from typing import Any
 
 class CFGFormatError(ValueError):
@@ -90,7 +91,20 @@ def extract_api_candidates(ast_node):
     return candidates
 
 def get_node_apis(node):
-    """return all api candidates belonging to a cfg node"""
+    """Get API candidates from a CFG node but don't grab entry/exit nodes since they don't directly represent source-code statements"""
+
+    node_type = node.get("type")
+
+    structural_types = {
+        "entry",
+        "exit",
+        "exceptional-exit",
+        "exception"
+    }
+
+    # Skip API extraction for structural CFG nodes.
+    if node_type in structural_types:
+        return [], "structural"
 
     ast_node = node.get("astNode")
 
@@ -99,7 +113,7 @@ def get_node_apis(node):
 
     candidate = _get_api_candidate(node)
 
-    if candidate:
+    if candidate: 
         return [candidate], "legacy_partial"
 
     return [], "legacy_partial"

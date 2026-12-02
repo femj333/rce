@@ -141,7 +141,7 @@
   ],
   "states": {
     "q0": {
-      "mapping_status": "partial",
+      "mapping_status": "no_candidate",
       "bitmap_hex": null,
       "syscall_count": null,
       "errors": [

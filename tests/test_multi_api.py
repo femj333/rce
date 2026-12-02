@@ -9,6 +9,10 @@ from enforcement.syscall_resolver import (
     annotate_dfa
 )
 
+from enforcement.cfg_adapter import (
+    extract_api_candidates,
+    get_node_apis
+)
 
 class TestMultiAPI(unittest.TestCase):
 
@@ -119,6 +123,35 @@ class TestMultiAPI(unittest.TestCase):
         self.assertEqual(
             state["mapped_syscalls"], ["openat"]
         )
+
+    
+    def test_structural_node_no_apis(self):
+        # Simulates an entry node whose AST contains
+        # the entire function body.
+        entry_node = {
+            "type": "entry",
+            "astNode": {
+                "type": "CallExpression",
+                "callee": {
+                    "type": "MemberExpression",
+                    "computed": False,
+                    "object": {
+                        "type": "Identifier",
+                        "name": "fs"
+                    },
+                    "property": {
+                        "type": "Identifier",
+                        "name": "readFileSync"
+                    }
+                },
+                "arguments": []
+            }
+        }
+    
+        apis, status = get_node_apis(entry_node)
+    
+        self.assertEqual(apis, [])
+        self.assertEqual(status, "structural")
 
 
 if __name__ == "__main__":
