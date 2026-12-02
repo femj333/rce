@@ -1,0 +1,30 @@
+{
+  "valid": true,
+  "enforcement_ready": false,
+  "errors": [],
+  "warnings": [
+    "Incomplete or absent syscall mapping in 5 state(s): q0, q1, q3, q4, q5",
+    "AST extraction not confirmed in 1 state(s); calls may be omitted",
+    "Opaque CFG edge IDs are not yet verified observable runtime events",
+    "Syntactic API names and mapping coverage are not independently verified"
+  ],
+  "info": [
+    "No API candidate found in 2 state(s); this does not imply zero syscalls"
+  ],
+  "stats": {
+    "state_count": 6,
+    "transition_count": 8,
+    "reachable_state_count": 6,
+    "unreachable_states": [],
+    "mapping_status_counts": {
+      "no_candidate": 2,
+      "partial": 1,
+      "resolved": 1,
+      "unresolved": 2
+    },
+    "states_without_candidates": [
+      "q1",
+      "q4"
+    ]
+  }
+}
