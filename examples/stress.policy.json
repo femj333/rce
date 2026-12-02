@@ -16,7 +16,10 @@
       "mapped_syscalls": [],
       "allowed_syscalls": null,
       "mapping_status": "no_candidate",
-      "terminal": false
+      "terminal": false,
+      "state_class": "structural",
+      "classification_confidence": "structural",
+      "requires_baseline": true
     },
     "q1": {
       "cfg_node_id": 1,
@@ -359,7 +362,10 @@
         "writev"
       ],
       "mapping_status": "resolved",
-      "terminal": false
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
     },
     "q2": {
       "cfg_node_id": 2,
@@ -383,7 +389,10 @@
       "mapped_syscalls": [],
       "allowed_syscalls": null,
       "mapping_status": "no_candidate",
-      "terminal": false
+      "terminal": false,
+      "state_class": "control_flow_only",
+      "classification_confidence": "syntactic",
+      "requires_baseline": true
     },
     "q3": {
       "cfg_node_id": 3,
@@ -407,7 +416,10 @@
       "mapped_syscalls": [],
       "allowed_syscalls": null,
       "mapping_status": "no_candidate",
-      "terminal": false
+      "terminal": false,
+      "state_class": "control_flow_only",
+      "classification_confidence": "syntactic",
+      "requires_baseline": true
     },
     "q4": {
       "cfg_node_id": 4,
@@ -431,7 +443,10 @@
       "mapped_syscalls": [],
       "allowed_syscalls": null,
       "mapping_status": "no_candidate",
-      "terminal": false
+      "terminal": false,
+      "state_class": "control_flow_only",
+      "classification_confidence": "syntactic",
+      "requires_baseline": true
     },
     "q5": {
       "cfg_node_id": 5,
@@ -461,14 +476,17 @@
           "native_bindings": {},
           "missing_native_mappings": [],
           "syscalls": [],
-          "mapping_status": "unresolved",
-          "reason": "API absent or unsupported expression"
+          "mapping_status": "resolved",
+          "reason": "verified_syscall_free"
         }
       },
       "mapped_syscalls": [],
-      "allowed_syscalls": null,
-      "mapping_status": "unresolved",
-      "terminal": false
+      "allowed_syscalls": [],
+      "mapping_status": "resolved",
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
     },
     "q6": {
       "cfg_node_id": 6,
@@ -746,7 +764,10 @@
         "writev"
       ],
       "mapping_status": "resolved",
-      "terminal": false
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
     },
     "q7": {
       "cfg_node_id": 7,
@@ -1024,7 +1045,10 @@
         "writev"
       ],
       "mapping_status": "resolved",
-      "terminal": false
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
     },
     "q8": {
       "cfg_node_id": 8,
@@ -1048,7 +1072,10 @@
       "mapped_syscalls": [],
       "allowed_syscalls": null,
       "mapping_status": "no_candidate",
-      "terminal": false
+      "terminal": false,
+      "state_class": "control_flow_only",
+      "classification_confidence": "syntactic",
+      "requires_baseline": true
     },
     "q9": {
       "cfg_node_id": 9,
@@ -1391,7 +1418,10 @@
         "writev"
       ],
       "mapping_status": "resolved",
-      "terminal": false
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
     },
     "q10": {
       "cfg_node_id": 10,
@@ -1415,7 +1445,10 @@
       "mapped_syscalls": [],
       "allowed_syscalls": null,
       "mapping_status": "no_candidate",
-      "terminal": false
+      "terminal": false,
+      "state_class": "control_flow_only",
+      "classification_confidence": "syntactic",
+      "requires_baseline": true
     },
     "q11": {
       "cfg_node_id": 11,
@@ -1430,7 +1463,10 @@
       "mapped_syscalls": [],
       "allowed_syscalls": null,
       "mapping_status": "no_candidate",
-      "terminal": true
+      "terminal": true,
+      "state_class": "structural",
+      "classification_confidence": "structural",
+      "requires_baseline": true
     }
   },
   "transitions": [
@@ -1576,9 +1612,9 @@
     "unreachable_states": [],
     "syscall_policy_status": "mapping_evidence_only",
     "mapping_summary": {
-      "resolved": 4,
+      "resolved": 5,
       "partial": 0,
-      "unresolved": 1,
+      "unresolved": 0,
       "no_candidate": 7
     },
     "enforcement_ready": false,

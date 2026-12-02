@@ -3,6 +3,8 @@ import copy
 import json
 from pathlib import Path
 from typing import Any
+from .syscall_free_apis import is_syscall_free
+from .state_classifier import classify_state
 
 class MappingError(ValueError):
     pass
@@ -45,6 +47,12 @@ def resolve_api(candidate, api_to_native, native_to_syscalls):
         "syscalls": [],
         "mapping_status": "unresolved"
     }
+
+    if is_syscall_free(candidate):
+        result["syscalls"] = []
+        result["mapping_status"] = "resolved"
+        result["reason"] = "verified_syscall_free"
+        return result
 
     # Locate the API in mapping-2.json
     if api_key is None or api_key not in api_to_native:
@@ -229,6 +237,11 @@ def annotate_dfa(
             )
         else:
             state["allowed_syscalls"] = None
+
+        # Classify the state after resolving its API mappings.
+        classification = classify_state(state)
+
+        state.update(classification)
 
         summary[status] += 1
 

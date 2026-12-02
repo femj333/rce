@@ -153,6 +153,26 @@ class TestMultiAPI(unittest.TestCase):
         self.assertEqual(apis, [])
         self.assertEqual(status, "structural")
 
+    
+    def test_syscall_free_path_join(self):
+        from enforcement.syscall_resolver import resolve_api
+    
+        result = resolve_api(
+            "path.join",
+            {},
+            {}
+        )
+    
+        self.assertEqual(
+            result["mapping_status"], "resolved"
+        )
+    
+        self.assertEqual(result["syscalls"], [])
+    
+        self.assertEqual(
+            result["reason"], "verified_syscall_free"
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
