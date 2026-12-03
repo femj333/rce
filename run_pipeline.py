@@ -267,12 +267,13 @@ def main():
             encoding="utf-8"
         )
 
-        # Generate application-wide identifiers.
+        # Generate app-wide API call-site IDs
         run_module(
             "enforcement.callsite_manifest",
             [
                 "--policies", str(destination),
                 "--source", str(source),
+                "--ast", str(workdir / "ast.json"),
                 "--output", str(destination / "callsites.json"),
             ],
             ROOT,

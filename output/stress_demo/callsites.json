@@ -1,8 +1,8 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "source": "/home/cadelgado/repos/mqp-remote-rce/examples/stress_demo.js",
   "scope": "discovered_policies_only",
-  "matching_status": "provisional_enclosing_cfg_node_locations",
+  "matching_status": "static_ast_ranges_not_v8_verified",
   "functions": [
     {
       "function_id": 0,
@@ -390,8 +390,17 @@
           "column": 6
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 67,
+          "column": 4
+        },
+        "end": {
+          "line": 73,
+          "column": 6
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 1,
@@ -409,8 +418,17 @@
           "column": 73
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 50,
+          "column": 21
+        },
+        "end": {
+          "line": 50,
+          "column": 73
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 2,
@@ -428,8 +446,17 @@
           "column": 73
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 50,
+          "column": 33
+        },
+        "end": {
+          "line": 50,
+          "column": 66
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 3,
@@ -447,8 +474,17 @@
           "column": 51
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 52,
+          "column": 21
+        },
+        "end": {
+          "line": 52,
+          "column": 51
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 4,
@@ -466,8 +502,17 @@
           "column": 45
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 54,
+          "column": 21
+        },
+        "end": {
+          "line": 54,
+          "column": 45
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 5,
@@ -486,7 +531,7 @@
         }
       },
       "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "match_status": "unmatched_exact_ast_location"
     },
     {
       "callsite_id": 6,
@@ -504,8 +549,17 @@
           "column": 55
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 57,
+          "column": 8
+        },
+        "end": {
+          "line": 57,
+          "column": 55
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 7,
@@ -523,8 +577,17 @@
           "column": 46
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 29,
+          "column": 20
+        },
+        "end": {
+          "line": 29,
+          "column": 45
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 8,
@@ -542,8 +605,17 @@
           "column": 58
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 33,
+          "column": 25
+        },
+        "end": {
+          "line": 33,
+          "column": 57
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 9,
@@ -561,8 +633,17 @@
           "column": 42
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 35,
+          "column": 12
+        },
+        "end": {
+          "line": 35,
+          "column": 33
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 10,
@@ -580,8 +661,17 @@
           "column": 61
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 36,
+          "column": 21
+        },
+        "end": {
+          "line": 36,
+          "column": 54
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 11,
@@ -599,8 +689,17 @@
           "column": 52
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 38,
+          "column": 21
+        },
+        "end": {
+          "line": 38,
+          "column": 45
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 12,
@@ -618,8 +717,17 @@
           "column": 32
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 11,
+          "column": 9
+        },
+        "end": {
+          "line": 11,
+          "column": 32
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 13,
@@ -637,8 +745,17 @@
           "column": 68
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 16,
+          "column": 17
+        },
+        "end": {
+          "line": 16,
+          "column": 67
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 14,
@@ -656,8 +773,17 @@
           "column": 68
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 16,
+          "column": 33
+        },
+        "end": {
+          "line": 16,
+          "column": 58
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 15,
@@ -675,8 +801,17 @@
           "column": 43
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 19,
+          "column": 21
+        },
+        "end": {
+          "line": 19,
+          "column": 42
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 16,
@@ -694,8 +829,17 @@
           "column": 44
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 20,
+          "column": 8
+        },
+        "end": {
+          "line": 20,
+          "column": 44
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 17,
@@ -713,8 +857,17 @@
           "column": 59
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 22,
+          "column": 8
+        },
+        "end": {
+          "line": 22,
+          "column": 59
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 18,
@@ -732,8 +885,17 @@
           "column": 76
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 77,
+          "column": 22
+        },
+        "end": {
+          "line": 77,
+          "column": 75
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 19,
@@ -751,8 +913,17 @@
           "column": 76
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 77,
+          "column": 47
+        },
+        "end": {
+          "line": 77,
+          "column": 58
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 20,
@@ -770,8 +941,17 @@
           "column": 76
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 77,
+          "column": 37
+        },
+        "end": {
+          "line": 77,
+          "column": 74
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 21,
@@ -789,8 +969,17 @@
           "column": 51
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 78,
+          "column": 17
+        },
+        "end": {
+          "line": 78,
+          "column": 50
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 22,
@@ -808,8 +997,17 @@
           "column": 63
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 81,
+          "column": 8
+        },
+        "end": {
+          "line": 81,
+          "column": 63
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 23,
@@ -827,8 +1025,17 @@
           "column": 69
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 82,
+          "column": 34
+        },
+        "end": {
+          "line": 82,
+          "column": 68
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 24,
@@ -846,8 +1053,17 @@
           "column": 69
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 82,
+          "column": 8
+        },
+        "end": {
+          "line": 82,
+          "column": 69
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 25,
@@ -865,8 +1081,17 @@
           "column": 79
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 83,
+          "column": 39
+        },
+        "end": {
+          "line": 83,
+          "column": 78
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 26,
@@ -884,8 +1109,17 @@
           "column": 79
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 83,
+          "column": 8
+        },
+        "end": {
+          "line": 83,
+          "column": 79
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 27,
@@ -903,8 +1137,17 @@
           "column": 74
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 84,
+          "column": 38
+        },
+        "end": {
+          "line": 84,
+          "column": 73
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 28,
@@ -922,8 +1165,17 @@
           "column": 74
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 84,
+          "column": 8
+        },
+        "end": {
+          "line": 84,
+          "column": 74
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 29,
@@ -941,8 +1193,17 @@
           "column": 23
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 85,
+          "column": 8
+        },
+        "end": {
+          "line": 85,
+          "column": 23
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 30,
@@ -960,8 +1221,17 @@
           "column": 27
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 89,
+          "column": 8
+        },
+        "end": {
+          "line": 89,
+          "column": 27
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     },
     {
       "callsite_id": 31,
@@ -979,23 +1249,28 @@
           "column": 31
         }
       },
-      "exact_call_expression_location": null,
-      "match_status": "needs_exact_call_expression_location_and_v8_validation"
+      "exact_call_expression_location": {
+        "start": {
+          "line": 90,
+          "column": 8
+        },
+        "end": {
+          "line": 90,
+          "column": 31
+        }
+      },
+      "match_status": "exact_ast_syntax_not_v8_verified"
     }
   ],
   "warnings": [
-    "chooseOperation/q3 contains 2 distinct API candidates inside one CFG node; their precise call sites are unknown",
-    "inspectFile/q3 contains 2 distinct API candidates inside one CFG node; their precise call sites are unknown",
-    "main/q1 contains 3 distinct API candidates inside one CFG node; their precise call sites are unknown",
-    "main/q4 contains 2 distinct API candidates inside one CFG node; their precise call sites are unknown",
-    "main/q5 contains 2 distinct API candidates inside one CFG node; their precise call sites are unknown",
-    "main/q6 contains 2 distinct API candidates inside one CFG node; their precise call sites are unknown",
-    "Global scope, nested functions, aliases, and dynamic calls may be missing if they are not represented in the input policy files",
-    "An API candidate is not proof of a V8 native callback event; this manifest is not yet a runtime lookup or enforcement artifact"
+    "No exact call range for chooseOperation/q9/console.log",
+    "Call-site IDs are build-specific, and AST syntax is not proof of a V8 native event",
+    "Only discovered top-level function policies are covered; global/nested/dynamic code may be absent"
   ],
   "counts": {
     "functions": 5,
     "states": 48,
-    "api_candidates": 32
+    "api_candidates": 32,
+    "exact_call_ranges": 31
   }
 }
