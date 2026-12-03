@@ -267,6 +267,18 @@ def main():
             encoding="utf-8"
         )
 
+        # Generate application-wide identifiers.
+        run_module(
+            "enforcement.callsite_manifest",
+            [
+                "--policies", str(destination),
+                "--source", str(source),
+                "--output", str(destination / "callsites.json"),
+            ],
+            ROOT,
+            env,
+        )
+
     # TemporaryDirectory automatically removes AST,
     # CFG, and other intermediate JSON files.
 
