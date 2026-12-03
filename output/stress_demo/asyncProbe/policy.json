@@ -1,0 +1,862 @@
+{
+  "schema_version": 1,
+  "name": "asyncProbe",
+  "initial_state": "q0",
+  "states": {
+    "q0": {
+      "cfg_node_id": 0,
+      "node_type": "entry",
+      "location": null,
+      "callee": null,
+      "object": null,
+      "parameters": null,
+      "apis": [],
+      "api_extraction_status": "structural",
+      "api_resolutions": {},
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "no_candidate",
+      "terminal": false,
+      "state_class": "structural",
+      "classification_confidence": "structural",
+      "requires_baseline": true
+    },
+    "q1": {
+      "cfg_node_id": 1,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 67,
+          "column": 4
+        },
+        "end": {
+          "line": 73,
+          "column": 6
+        }
+      },
+      "callee": "readdir",
+      "object": "fs",
+      "parameters": [
+        {
+          "type": "Identifier",
+          "name": "directory",
+          "range": [
+            1896,
+            1905
+          ],
+          "loc": {
+            "start": {
+              "line": 67,
+              "column": 15
+            },
+            "end": {
+              "line": 67,
+              "column": 24
+            }
+          }
+        },
+        {
+          "type": "FunctionExpression",
+          "id": null,
+          "params": [
+            {
+              "type": "Identifier",
+              "name": "error",
+              "range": [
+                1917,
+                1922
+              ],
+              "loc": {
+                "start": {
+                  "line": 67,
+                  "column": 36
+                },
+                "end": {
+                  "line": 67,
+                  "column": 41
+                }
+              }
+            },
+            {
+              "type": "Identifier",
+              "name": "entries",
+              "range": [
+                1924,
+                1931
+              ],
+              "loc": {
+                "start": {
+                  "line": 67,
+                  "column": 43
+                },
+                "end": {
+                  "line": 67,
+                  "column": 50
+                }
+              }
+            }
+          ],
+          "body": {
+            "type": "BlockStatement",
+            "body": [
+              {
+                "type": "IfStatement",
+                "test": {
+                  "type": "Identifier",
+                  "name": "error",
+                  "range": [
+                    1947,
+                    1952
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 68,
+                      "column": 12
+                    },
+                    "end": {
+                      "line": 68,
+                      "column": 17
+                    }
+                  }
+                },
+                "consequent": {
+                  "type": "BlockStatement",
+                  "body": [
+                    {
+                      "type": "ExpressionStatement",
+                      "expression": {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "computed": false,
+                          "object": {
+                            "type": "Identifier",
+                            "name": "console",
+                            "range": [
+                              1968,
+                              1975
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 69,
+                                "column": 12
+                              },
+                              "end": {
+                                "line": 69,
+                                "column": 19
+                              }
+                            }
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "log",
+                            "range": [
+                              1976,
+                              1979
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 69,
+                                "column": 20
+                              },
+                              "end": {
+                                "line": 69,
+                                "column": 23
+                              }
+                            }
+                          },
+                          "range": [
+                            1968,
+                            1979
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 69,
+                              "column": 12
+                            },
+                            "end": {
+                              "line": 69,
+                              "column": 23
+                            }
+                          }
+                        },
+                        "arguments": [
+                          {
+                            "type": "Literal",
+                            "value": "Async error:",
+                            "raw": "\"Async error:\"",
+                            "range": [
+                              1980,
+                              1994
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 69,
+                                "column": 24
+                              },
+                              "end": {
+                                "line": 69,
+                                "column": 38
+                              }
+                            }
+                          },
+                          {
+                            "type": "MemberExpression",
+                            "computed": false,
+                            "object": {
+                              "type": "Identifier",
+                              "name": "error",
+                              "range": [
+                                1996,
+                                2001
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 69,
+                                  "column": 40
+                                },
+                                "end": {
+                                  "line": 69,
+                                  "column": 45
+                                }
+                              }
+                            },
+                            "property": {
+                              "type": "Identifier",
+                              "name": "message",
+                              "range": [
+                                2002,
+                                2009
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 69,
+                                  "column": 46
+                                },
+                                "end": {
+                                  "line": 69,
+                                  "column": 53
+                                }
+                              }
+                            },
+                            "range": [
+                              1996,
+                              2009
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 69,
+                                "column": 40
+                              },
+                              "end": {
+                                "line": 69,
+                                "column": 53
+                              }
+                            }
+                          }
+                        ],
+                        "range": [
+                          1968,
+                          2010
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 69,
+                            "column": 12
+                          },
+                          "end": {
+                            "line": 69,
+                            "column": 54
+                          }
+                        }
+                      },
+                      "range": [
+                        1968,
+                        2011
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 69,
+                          "column": 12
+                        },
+                        "end": {
+                          "line": 69,
+                          "column": 55
+                        }
+                      }
+                    },
+                    {
+                      "type": "ReturnStatement",
+                      "argument": null,
+                      "range": [
+                        2024,
+                        2031
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 70,
+                          "column": 12
+                        },
+                        "end": {
+                          "line": 70,
+                          "column": 19
+                        }
+                      }
+                    }
+                  ],
+                  "range": [
+                    1954,
+                    2041
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 68,
+                      "column": 19
+                    },
+                    "end": {
+                      "line": 71,
+                      "column": 9
+                    }
+                  }
+                },
+                "alternate": null,
+                "range": [
+                  1943,
+                  2041
+                ],
+                "loc": {
+                  "start": {
+                    "line": 68,
+                    "column": 8
+                  },
+                  "end": {
+                    "line": 71,
+                    "column": 9
+                  }
+                }
+              },
+              {
+                "type": "ExpressionStatement",
+                "expression": {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "computed": false,
+                    "object": {
+                      "type": "Identifier",
+                      "name": "console",
+                      "range": [
+                        2050,
+                        2057
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 72,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 72,
+                          "column": 15
+                        }
+                      }
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "log",
+                      "range": [
+                        2058,
+                        2061
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 72,
+                          "column": 16
+                        },
+                        "end": {
+                          "line": 72,
+                          "column": 19
+                        }
+                      }
+                    },
+                    "range": [
+                      2050,
+                      2061
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 72,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 72,
+                        "column": 19
+                      }
+                    }
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": "Async entries:",
+                      "raw": "\"Async entries:\"",
+                      "range": [
+                        2062,
+                        2078
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 72,
+                          "column": 20
+                        },
+                        "end": {
+                          "line": 72,
+                          "column": 36
+                        }
+                      }
+                    },
+                    {
+                      "type": "MemberExpression",
+                      "computed": false,
+                      "object": {
+                        "type": "Identifier",
+                        "name": "entries",
+                        "range": [
+                          2080,
+                          2087
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 72,
+                            "column": 38
+                          },
+                          "end": {
+                            "line": 72,
+                            "column": 45
+                          }
+                        }
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "length",
+                        "range": [
+                          2088,
+                          2094
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 72,
+                            "column": 46
+                          },
+                          "end": {
+                            "line": 72,
+                            "column": 52
+                          }
+                        }
+                      },
+                      "range": [
+                        2080,
+                        2094
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 72,
+                          "column": 38
+                        },
+                        "end": {
+                          "line": 72,
+                          "column": 52
+                        }
+                      }
+                    }
+                  ],
+                  "range": [
+                    2050,
+                    2095
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 72,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 72,
+                      "column": 53
+                    }
+                  }
+                },
+                "range": [
+                  2050,
+                  2096
+                ],
+                "loc": {
+                  "start": {
+                    "line": 72,
+                    "column": 8
+                  },
+                  "end": {
+                    "line": 72,
+                    "column": 54
+                  }
+                }
+              }
+            ],
+            "range": [
+              1933,
+              2102
+            ],
+            "loc": {
+              "start": {
+                "line": 67,
+                "column": 52
+              },
+              "end": {
+                "line": 73,
+                "column": 5
+              }
+            }
+          },
+          "generator": false,
+          "expression": false,
+          "async": false,
+          "range": [
+            1907,
+            2102
+          ],
+          "loc": {
+            "start": {
+              "line": 67,
+              "column": 26
+            },
+            "end": {
+              "line": 73,
+              "column": 5
+            }
+          }
+        }
+      ],
+      "apis": [
+        "fs.readdir"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "fs.readdir": {
+          "candidate": "fs.readdir",
+          "mapping_key": "readdir@fs",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {
+            "readdir@fs": [
+              "bind",
+              "brk",
+              "clock_getres",
+              "clock_gettime",
+              "close",
+              "connect",
+              "epoll_ctl",
+              "epoll_pwait",
+              "epoll_wait",
+              "exit",
+              "exit_group",
+              "fcntl",
+              "fstat",
+              "futex",
+              "getdents64",
+              "getpeername",
+              "getpid",
+              "getsockname",
+              "getsockopt",
+              "gettimeofday",
+              "getuid",
+              "inotify_rm_watch",
+              "ioctl",
+              "kill",
+              "lseek",
+              "lstat",
+              "madvise",
+              "mkdir",
+              "mmap",
+              "mprotect",
+              "mremap",
+              "munmap",
+              "newfstatat",
+              "open",
+              "poll",
+              "pwrite64",
+              "pwritev",
+              "read",
+              "readv",
+              "recvfrom",
+              "recvmmsg",
+              "recvmsg",
+              "rt_sigaction",
+              "rt_sigprocmask",
+              "rt_sigqueueinfo",
+              "sched_yield",
+              "sendmmsg",
+              "sendmsg",
+              "sendto",
+              "set_robust_list",
+              "setsockopt",
+              "shutdown",
+              "socket",
+              "stat",
+              "statx",
+              "tkill",
+              "uname",
+              "unlink",
+              "write",
+              "writev"
+            ]
+          },
+          "missing_native_mappings": [],
+          "syscalls": [
+            "bind",
+            "brk",
+            "clock_getres",
+            "clock_gettime",
+            "close",
+            "connect",
+            "epoll_ctl",
+            "epoll_pwait",
+            "epoll_wait",
+            "exit",
+            "exit_group",
+            "fcntl",
+            "fstat",
+            "futex",
+            "getdents64",
+            "getpeername",
+            "getpid",
+            "getsockname",
+            "getsockopt",
+            "gettimeofday",
+            "getuid",
+            "inotify_rm_watch",
+            "ioctl",
+            "kill",
+            "lseek",
+            "lstat",
+            "madvise",
+            "mkdir",
+            "mmap",
+            "mprotect",
+            "mremap",
+            "munmap",
+            "newfstatat",
+            "open",
+            "poll",
+            "pwrite64",
+            "pwritev",
+            "read",
+            "readv",
+            "recvfrom",
+            "recvmmsg",
+            "recvmsg",
+            "rt_sigaction",
+            "rt_sigprocmask",
+            "rt_sigqueueinfo",
+            "sched_yield",
+            "sendmmsg",
+            "sendmsg",
+            "sendto",
+            "set_robust_list",
+            "setsockopt",
+            "shutdown",
+            "socket",
+            "stat",
+            "statx",
+            "tkill",
+            "uname",
+            "unlink",
+            "write",
+            "writev"
+          ],
+          "mapping_status": "resolved"
+        }
+      },
+      "mapped_syscalls": [
+        "bind",
+        "brk",
+        "clock_getres",
+        "clock_gettime",
+        "close",
+        "connect",
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "fcntl",
+        "fstat",
+        "futex",
+        "getdents64",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "getsockopt",
+        "gettimeofday",
+        "getuid",
+        "inotify_rm_watch",
+        "ioctl",
+        "kill",
+        "lseek",
+        "lstat",
+        "madvise",
+        "mkdir",
+        "mmap",
+        "mprotect",
+        "mremap",
+        "munmap",
+        "newfstatat",
+        "open",
+        "poll",
+        "pwrite64",
+        "pwritev",
+        "read",
+        "readv",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigqueueinfo",
+        "sched_yield",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "shutdown",
+        "socket",
+        "stat",
+        "statx",
+        "tkill",
+        "uname",
+        "unlink",
+        "write",
+        "writev"
+      ],
+      "allowed_syscalls": [
+        "bind",
+        "brk",
+        "clock_getres",
+        "clock_gettime",
+        "close",
+        "connect",
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "fcntl",
+        "fstat",
+        "futex",
+        "getdents64",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "getsockopt",
+        "gettimeofday",
+        "getuid",
+        "inotify_rm_watch",
+        "ioctl",
+        "kill",
+        "lseek",
+        "lstat",
+        "madvise",
+        "mkdir",
+        "mmap",
+        "mprotect",
+        "mremap",
+        "munmap",
+        "newfstatat",
+        "open",
+        "poll",
+        "pwrite64",
+        "pwritev",
+        "read",
+        "readv",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigqueueinfo",
+        "sched_yield",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "shutdown",
+        "socket",
+        "stat",
+        "statx",
+        "tkill",
+        "uname",
+        "unlink",
+        "write",
+        "writev"
+      ],
+      "mapping_status": "resolved",
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
+    },
+    "q2": {
+      "cfg_node_id": 2,
+      "node_type": "exit",
+      "location": null,
+      "callee": null,
+      "object": null,
+      "parameters": null,
+      "apis": [],
+      "api_extraction_status": "structural",
+      "api_resolutions": {},
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "no_candidate",
+      "terminal": true,
+      "state_class": "structural",
+      "classification_confidence": "structural",
+      "requires_baseline": true
+    }
+  },
+  "transitions": [
+    {
+      "from": "q0",
+      "event": "edge:0:1:0",
+      "to": "q1",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 0
+    },
+    {
+      "from": "q1",
+      "event": "edge:1:2:0",
+      "to": "q2",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 1
+    }
+  ],
+  "metadata": {
+    "source_format": "source_to_apis/cfg.js",
+    "state_granularity": "CFG node (not necessarily basic block)",
+    "transition_semantics": "opaque CFG edge IDs; runtime instrumentation pending",
+    "automaton_status": "partial dfa",
+    "unreachable_states": [],
+    "syscall_policy_status": "mapping_evidence_only",
+    "mapping_summary": {
+      "resolved": 1,
+      "partial": 0,
+      "unresolved": 0,
+      "no_candidate": 2
+    },
+    "enforcement_ready": false,
+    "limitations": [
+      "API identities are syntactic and not yet verified",
+      "Mapping data has not been proven complete",
+      "Some runtime syscalls may occur outside mapped API calls",
+      "Async callbacks and worker-pool execution are not modeled",
+      "State transitions are not yet linked to runtime instrumentation"
+    ]
+  }
+}

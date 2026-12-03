@@ -1,0 +1,2622 @@
+{
+  "function": "chooseOperation",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": null,
+      "astNode": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "VariableDeclaration",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "result",
+                  "range": [
+                    1272,
+                    1278
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 46,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 46,
+                      "column": 14
+                    }
+                  }
+                },
+                "init": {
+                  "type": "Literal",
+                  "value": 0,
+                  "raw": "0",
+                  "range": [
+                    1281,
+                    1282
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 46,
+                      "column": 17
+                    },
+                    "end": {
+                      "line": 46,
+                      "column": 18
+                    }
+                  }
+                },
+                "range": [
+                  1272,
+                  1282
+                ],
+                "loc": {
+                  "start": {
+                    "line": 46,
+                    "column": 8
+                  },
+                  "end": {
+                    "line": 46,
+                    "column": 18
+                  }
+                }
+              }
+            ],
+            "kind": "let",
+            "range": [
+              1268,
+              1283
+            ],
+            "loc": {
+              "start": {
+                "line": 46,
+                "column": 4
+              },
+              "end": {
+                "line": 46,
+                "column": 19
+              }
+            }
+          },
+          {
+            "type": "TryStatement",
+            "block": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "IfStatement",
+                  "test": {
+                    "type": "BinaryExpression",
+                    "operator": "===",
+                    "left": {
+                      "type": "Identifier",
+                      "name": "mode",
+                      "range": [
+                        1307,
+                        1311
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 49,
+                          "column": 12
+                        },
+                        "end": {
+                          "line": 49,
+                          "column": 16
+                        }
+                      }
+                    },
+                    "right": {
+                      "type": "Literal",
+                      "value": "file",
+                      "raw": "\"file\"",
+                      "range": [
+                        1316,
+                        1322
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 49,
+                          "column": 21
+                        },
+                        "end": {
+                          "line": 49,
+                          "column": 27
+                        }
+                      }
+                    },
+                    "range": [
+                      1307,
+                      1322
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 49,
+                        "column": 12
+                      },
+                      "end": {
+                        "line": 49,
+                        "column": 27
+                      }
+                    }
+                  },
+                  "consequent": {
+                    "type": "BlockStatement",
+                    "body": [
+                      {
+                        "type": "ExpressionStatement",
+                        "expression": {
+                          "type": "AssignmentExpression",
+                          "operator": "=",
+                          "left": {
+                            "type": "Identifier",
+                            "name": "result",
+                            "range": [
+                              1338,
+                              1344
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 50,
+                                "column": 12
+                              },
+                              "end": {
+                                "line": 50,
+                                "column": 18
+                              }
+                            }
+                          },
+                          "right": {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "Identifier",
+                              "name": "inspectFile",
+                              "range": [
+                                1347,
+                                1358
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 50,
+                                  "column": 21
+                                },
+                                "end": {
+                                  "line": 50,
+                                  "column": 32
+                                }
+                              }
+                            },
+                            "arguments": [
+                              {
+                                "type": "CallExpression",
+                                "callee": {
+                                  "type": "MemberExpression",
+                                  "computed": false,
+                                  "object": {
+                                    "type": "Identifier",
+                                    "name": "path",
+                                    "range": [
+                                      1359,
+                                      1363
+                                    ],
+                                    "loc": {
+                                      "start": {
+                                        "line": 50,
+                                        "column": 33
+                                      },
+                                      "end": {
+                                        "line": 50,
+                                        "column": 37
+                                      }
+                                    }
+                                  },
+                                  "property": {
+                                    "type": "Identifier",
+                                    "name": "join",
+                                    "range": [
+                                      1364,
+                                      1368
+                                    ],
+                                    "loc": {
+                                      "start": {
+                                        "line": 50,
+                                        "column": 38
+                                      },
+                                      "end": {
+                                        "line": 50,
+                                        "column": 42
+                                      }
+                                    }
+                                  },
+                                  "range": [
+                                    1359,
+                                    1368
+                                  ],
+                                  "loc": {
+                                    "start": {
+                                      "line": 50,
+                                      "column": 33
+                                    },
+                                    "end": {
+                                      "line": 50,
+                                      "column": 42
+                                    }
+                                  }
+                                },
+                                "arguments": [
+                                  {
+                                    "type": "Identifier",
+                                    "name": "directory",
+                                    "range": [
+                                      1369,
+                                      1378
+                                    ],
+                                    "loc": {
+                                      "start": {
+                                        "line": 50,
+                                        "column": 43
+                                      },
+                                      "end": {
+                                        "line": 50,
+                                        "column": 52
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "type": "Literal",
+                                    "value": "alpha.txt",
+                                    "raw": "\"alpha.txt\"",
+                                    "range": [
+                                      1380,
+                                      1391
+                                    ],
+                                    "loc": {
+                                      "start": {
+                                        "line": 50,
+                                        "column": 54
+                                      },
+                                      "end": {
+                                        "line": 50,
+                                        "column": 65
+                                      }
+                                    }
+                                  }
+                                ],
+                                "range": [
+                                  1359,
+                                  1392
+                                ],
+                                "loc": {
+                                  "start": {
+                                    "line": 50,
+                                    "column": 33
+                                  },
+                                  "end": {
+                                    "line": 50,
+                                    "column": 66
+                                  }
+                                }
+                              },
+                              {
+                                "type": "Literal",
+                                "value": true,
+                                "raw": "true",
+                                "range": [
+                                  1394,
+                                  1398
+                                ],
+                                "loc": {
+                                  "start": {
+                                    "line": 50,
+                                    "column": 68
+                                  },
+                                  "end": {
+                                    "line": 50,
+                                    "column": 72
+                                  }
+                                }
+                              }
+                            ],
+                            "range": [
+                              1347,
+                              1399
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 50,
+                                "column": 21
+                              },
+                              "end": {
+                                "line": 50,
+                                "column": 73
+                              }
+                            }
+                          },
+                          "range": [
+                            1338,
+                            1399
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 50,
+                              "column": 12
+                            },
+                            "end": {
+                              "line": 50,
+                              "column": 73
+                            }
+                          }
+                        },
+                        "range": [
+                          1338,
+                          1400
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 50,
+                            "column": 12
+                          },
+                          "end": {
+                            "line": 50,
+                            "column": 74
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      1324,
+                      1410
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 49,
+                        "column": 29
+                      },
+                      "end": {
+                        "line": 51,
+                        "column": 9
+                      }
+                    }
+                  },
+                  "alternate": {
+                    "type": "IfStatement",
+                    "test": {
+                      "type": "BinaryExpression",
+                      "operator": "===",
+                      "left": {
+                        "type": "Identifier",
+                        "name": "mode",
+                        "range": [
+                          1420,
+                          1424
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 51,
+                            "column": 19
+                          },
+                          "end": {
+                            "line": 51,
+                            "column": 23
+                          }
+                        }
+                      },
+                      "right": {
+                        "type": "Literal",
+                        "value": "directory",
+                        "raw": "\"directory\"",
+                        "range": [
+                          1429,
+                          1440
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 51,
+                            "column": 28
+                          },
+                          "end": {
+                            "line": 51,
+                            "column": 39
+                          }
+                        }
+                      },
+                      "range": [
+                        1420,
+                        1440
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 51,
+                          "column": 19
+                        },
+                        "end": {
+                          "line": 51,
+                          "column": 39
+                        }
+                      }
+                    },
+                    "consequent": {
+                      "type": "BlockStatement",
+                      "body": [
+                        {
+                          "type": "ExpressionStatement",
+                          "expression": {
+                            "type": "AssignmentExpression",
+                            "operator": "=",
+                            "left": {
+                              "type": "Identifier",
+                              "name": "result",
+                              "range": [
+                                1456,
+                                1462
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 52,
+                                  "column": 12
+                                },
+                                "end": {
+                                  "line": 52,
+                                  "column": 18
+                                }
+                              }
+                            },
+                            "right": {
+                              "type": "CallExpression",
+                              "callee": {
+                                "type": "Identifier",
+                                "name": "inspectDirectory",
+                                "range": [
+                                  1465,
+                                  1481
+                                ],
+                                "loc": {
+                                  "start": {
+                                    "line": 52,
+                                    "column": 21
+                                  },
+                                  "end": {
+                                    "line": 52,
+                                    "column": 37
+                                  }
+                                }
+                              },
+                              "arguments": [
+                                {
+                                  "type": "Identifier",
+                                  "name": "directory",
+                                  "range": [
+                                    1482,
+                                    1491
+                                  ],
+                                  "loc": {
+                                    "start": {
+                                      "line": 52,
+                                      "column": 38
+                                    },
+                                    "end": {
+                                      "line": 52,
+                                      "column": 47
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "Literal",
+                                  "value": 5,
+                                  "raw": "5",
+                                  "range": [
+                                    1493,
+                                    1494
+                                  ],
+                                  "loc": {
+                                    "start": {
+                                      "line": 52,
+                                      "column": 49
+                                    },
+                                    "end": {
+                                      "line": 52,
+                                      "column": 50
+                                    }
+                                  }
+                                }
+                              ],
+                              "range": [
+                                1465,
+                                1495
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 52,
+                                  "column": 21
+                                },
+                                "end": {
+                                  "line": 52,
+                                  "column": 51
+                                }
+                              }
+                            },
+                            "range": [
+                              1456,
+                              1495
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 52,
+                                "column": 12
+                              },
+                              "end": {
+                                "line": 52,
+                                "column": 51
+                              }
+                            }
+                          },
+                          "range": [
+                            1456,
+                            1496
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 52,
+                              "column": 12
+                            },
+                            "end": {
+                              "line": 52,
+                              "column": 52
+                            }
+                          }
+                        }
+                      ],
+                      "range": [
+                        1442,
+                        1506
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 51,
+                          "column": 41
+                        },
+                        "end": {
+                          "line": 53,
+                          "column": 9
+                        }
+                      }
+                    },
+                    "alternate": {
+                      "type": "BlockStatement",
+                      "body": [
+                        {
+                          "type": "ExpressionStatement",
+                          "expression": {
+                            "type": "AssignmentExpression",
+                            "operator": "=",
+                            "left": {
+                              "type": "Identifier",
+                              "name": "result",
+                              "range": [
+                                1526,
+                                1532
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 54,
+                                  "column": 12
+                                },
+                                "end": {
+                                  "line": 54,
+                                  "column": 18
+                                }
+                              }
+                            },
+                            "right": {
+                              "type": "CallExpression",
+                              "callee": {
+                                "type": "MemberExpression",
+                                "computed": false,
+                                "object": {
+                                  "type": "Identifier",
+                                  "name": "fs",
+                                  "range": [
+                                    1535,
+                                    1537
+                                  ],
+                                  "loc": {
+                                    "start": {
+                                      "line": 54,
+                                      "column": 21
+                                    },
+                                    "end": {
+                                      "line": 54,
+                                      "column": 23
+                                    }
+                                  }
+                                },
+                                "property": {
+                                  "type": "Identifier",
+                                  "name": "accessSync",
+                                  "range": [
+                                    1538,
+                                    1548
+                                  ],
+                                  "loc": {
+                                    "start": {
+                                      "line": 54,
+                                      "column": 24
+                                    },
+                                    "end": {
+                                      "line": 54,
+                                      "column": 34
+                                    }
+                                  }
+                                },
+                                "range": [
+                                  1535,
+                                  1548
+                                ],
+                                "loc": {
+                                  "start": {
+                                    "line": 54,
+                                    "column": 21
+                                  },
+                                  "end": {
+                                    "line": 54,
+                                    "column": 34
+                                  }
+                                }
+                              },
+                              "arguments": [
+                                {
+                                  "type": "Identifier",
+                                  "name": "directory",
+                                  "range": [
+                                    1549,
+                                    1558
+                                  ],
+                                  "loc": {
+                                    "start": {
+                                      "line": 54,
+                                      "column": 35
+                                    },
+                                    "end": {
+                                      "line": 54,
+                                      "column": 44
+                                    }
+                                  }
+                                }
+                              ],
+                              "range": [
+                                1535,
+                                1559
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 54,
+                                  "column": 21
+                                },
+                                "end": {
+                                  "line": 54,
+                                  "column": 45
+                                }
+                              }
+                            },
+                            "range": [
+                              1526,
+                              1559
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 54,
+                                "column": 12
+                              },
+                              "end": {
+                                "line": 54,
+                                "column": 45
+                              }
+                            }
+                          },
+                          "range": [
+                            1526,
+                            1560
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 54,
+                              "column": 12
+                            },
+                            "end": {
+                              "line": 54,
+                              "column": 46
+                            }
+                          }
+                        }
+                      ],
+                      "range": [
+                        1512,
+                        1570
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 53,
+                          "column": 15
+                        },
+                        "end": {
+                          "line": 55,
+                          "column": 9
+                        }
+                      }
+                    },
+                    "range": [
+                      1416,
+                      1570
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 51,
+                        "column": 15
+                      },
+                      "end": {
+                        "line": 55,
+                        "column": 9
+                      }
+                    }
+                  },
+                  "range": [
+                    1303,
+                    1570
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 49,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 55,
+                      "column": 9
+                    }
+                  }
+                }
+              ],
+              "range": [
+                1293,
+                1576
+              ],
+              "loc": {
+                "start": {
+                  "line": 48,
+                  "column": 8
+                },
+                "end": {
+                  "line": 56,
+                  "column": 5
+                }
+              }
+            },
+            "handler": {
+              "type": "CatchClause",
+              "param": {
+                "type": "Identifier",
+                "name": "error",
+                "range": [
+                  1584,
+                  1589
+                ],
+                "loc": {
+                  "start": {
+                    "line": 56,
+                    "column": 13
+                  },
+                  "end": {
+                    "line": 56,
+                    "column": 18
+                  }
+                }
+              },
+              "body": {
+                "type": "BlockStatement",
+                "body": [
+                  {
+                    "type": "ExpressionStatement",
+                    "expression": {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "computed": false,
+                        "object": {
+                          "type": "Identifier",
+                          "name": "console",
+                          "range": [
+                            1601,
+                            1608
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 57,
+                              "column": 8
+                            },
+                            "end": {
+                              "line": 57,
+                              "column": 15
+                            }
+                          }
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "log",
+                          "range": [
+                            1609,
+                            1612
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 57,
+                              "column": 16
+                            },
+                            "end": {
+                              "line": 57,
+                              "column": 19
+                            }
+                          }
+                        },
+                        "range": [
+                          1601,
+                          1612
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 57,
+                            "column": 8
+                          },
+                          "end": {
+                            "line": 57,
+                            "column": 19
+                          }
+                        }
+                      },
+                      "arguments": [
+                        {
+                          "type": "Literal",
+                          "value": "Operation failed:",
+                          "raw": "\"Operation failed:\"",
+                          "range": [
+                            1613,
+                            1632
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 57,
+                              "column": 20
+                            },
+                            "end": {
+                              "line": 57,
+                              "column": 39
+                            }
+                          }
+                        },
+                        {
+                          "type": "MemberExpression",
+                          "computed": false,
+                          "object": {
+                            "type": "Identifier",
+                            "name": "error",
+                            "range": [
+                              1634,
+                              1639
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 57,
+                                "column": 41
+                              },
+                              "end": {
+                                "line": 57,
+                                "column": 46
+                              }
+                            }
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "message",
+                            "range": [
+                              1640,
+                              1647
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 57,
+                                "column": 47
+                              },
+                              "end": {
+                                "line": 57,
+                                "column": 54
+                              }
+                            }
+                          },
+                          "range": [
+                            1634,
+                            1647
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 57,
+                              "column": 41
+                            },
+                            "end": {
+                              "line": 57,
+                              "column": 54
+                            }
+                          }
+                        }
+                      ],
+                      "range": [
+                        1601,
+                        1648
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 57,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 57,
+                          "column": 55
+                        }
+                      }
+                    },
+                    "range": [
+                      1601,
+                      1649
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 57,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 57,
+                        "column": 56
+                      }
+                    }
+                  },
+                  {
+                    "type": "ReturnStatement",
+                    "argument": {
+                      "type": "UnaryExpression",
+                      "operator": "-",
+                      "argument": {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "range": [
+                          1666,
+                          1667
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 58,
+                            "column": 16
+                          },
+                          "end": {
+                            "line": 58,
+                            "column": 17
+                          }
+                        }
+                      },
+                      "prefix": true,
+                      "range": [
+                        1665,
+                        1667
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 58,
+                          "column": 15
+                        },
+                        "end": {
+                          "line": 58,
+                          "column": 17
+                        }
+                      }
+                    },
+                    "range": [
+                      1658,
+                      1668
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 58,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 58,
+                        "column": 18
+                      }
+                    }
+                  }
+                ],
+                "range": [
+                  1591,
+                  1674
+                ],
+                "loc": {
+                  "start": {
+                    "line": 56,
+                    "column": 20
+                  },
+                  "end": {
+                    "line": 59,
+                    "column": 5
+                  }
+                }
+              },
+              "range": [
+                1577,
+                1674
+              ],
+              "loc": {
+                "start": {
+                  "line": 56,
+                  "column": 6
+                },
+                "end": {
+                  "line": 59,
+                  "column": 5
+                }
+              }
+            },
+            "finalizer": null,
+            "range": [
+              1289,
+              1674
+            ],
+            "loc": {
+              "start": {
+                "line": 48,
+                "column": 4
+              },
+              "end": {
+                "line": 59,
+                "column": 5
+              }
+            }
+          },
+          {
+            "type": "ReturnStatement",
+            "argument": {
+              "type": "Identifier",
+              "name": "result",
+              "range": [
+                1687,
+                1693
+              ],
+              "loc": {
+                "start": {
+                  "line": 61,
+                  "column": 11
+                },
+                "end": {
+                  "line": 61,
+                  "column": 17
+                }
+              }
+            },
+            "range": [
+              1680,
+              1694
+            ],
+            "loc": {
+              "start": {
+                "line": 61,
+                "column": 4
+              },
+              "end": {
+                "line": 61,
+                "column": 18
+              }
+            }
+          }
+        ],
+        "range": [
+          1262,
+          1696
+        ],
+        "loc": {
+          "start": {
+            "line": 45,
+            "column": 42
+          },
+          "end": {
+            "line": 62,
+            "column": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 1,
+      "type": "VariableDeclaration",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 46,
+          "column": 4
+        },
+        "end": {
+          "line": 46,
+          "column": 19
+        }
+      },
+      "astNode": {
+        "type": "VariableDeclaration",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "result",
+              "range": [
+                1272,
+                1278
+              ],
+              "loc": {
+                "start": {
+                  "line": 46,
+                  "column": 8
+                },
+                "end": {
+                  "line": 46,
+                  "column": 14
+                }
+              }
+            },
+            "init": {
+              "type": "Literal",
+              "value": 0,
+              "raw": "0",
+              "range": [
+                1281,
+                1282
+              ],
+              "loc": {
+                "start": {
+                  "line": 46,
+                  "column": 17
+                },
+                "end": {
+                  "line": 46,
+                  "column": 18
+                }
+              }
+            },
+            "range": [
+              1272,
+              1282
+            ],
+            "loc": {
+              "start": {
+                "line": 46,
+                "column": 8
+              },
+              "end": {
+                "line": 46,
+                "column": 18
+              }
+            }
+          }
+        ],
+        "kind": "let",
+        "range": [
+          1268,
+          1283
+        ],
+        "loc": {
+          "start": {
+            "line": 46,
+            "column": 4
+          },
+          "end": {
+            "line": 46,
+            "column": 19
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "BinaryExpression",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 49,
+          "column": 12
+        },
+        "end": {
+          "line": 49,
+          "column": 27
+        }
+      },
+      "astNode": {
+        "type": "BinaryExpression",
+        "operator": "===",
+        "left": {
+          "type": "Identifier",
+          "name": "mode",
+          "range": [
+            1307,
+            1311
+          ],
+          "loc": {
+            "start": {
+              "line": 49,
+              "column": 12
+            },
+            "end": {
+              "line": 49,
+              "column": 16
+            }
+          }
+        },
+        "right": {
+          "type": "Literal",
+          "value": "file",
+          "raw": "\"file\"",
+          "range": [
+            1316,
+            1322
+          ],
+          "loc": {
+            "start": {
+              "line": 49,
+              "column": 21
+            },
+            "end": {
+              "line": 49,
+              "column": 27
+            }
+          }
+        },
+        "range": [
+          1307,
+          1322
+        ],
+        "loc": {
+          "start": {
+            "line": 49,
+            "column": 12
+          },
+          "end": {
+            "line": 49,
+            "column": 27
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "type": "AssignmentExpression",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 50,
+          "column": 12
+        },
+        "end": {
+          "line": 50,
+          "column": 73
+        }
+      },
+      "astNode": {
+        "type": "AssignmentExpression",
+        "operator": "=",
+        "left": {
+          "type": "Identifier",
+          "name": "result",
+          "range": [
+            1338,
+            1344
+          ],
+          "loc": {
+            "start": {
+              "line": 50,
+              "column": 12
+            },
+            "end": {
+              "line": 50,
+              "column": 18
+            }
+          }
+        },
+        "right": {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "inspectFile",
+            "range": [
+              1347,
+              1358
+            ],
+            "loc": {
+              "start": {
+                "line": 50,
+                "column": 21
+              },
+              "end": {
+                "line": 50,
+                "column": 32
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "computed": false,
+                "object": {
+                  "type": "Identifier",
+                  "name": "path",
+                  "range": [
+                    1359,
+                    1363
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 50,
+                      "column": 33
+                    },
+                    "end": {
+                      "line": 50,
+                      "column": 37
+                    }
+                  }
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "join",
+                  "range": [
+                    1364,
+                    1368
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 50,
+                      "column": 38
+                    },
+                    "end": {
+                      "line": 50,
+                      "column": 42
+                    }
+                  }
+                },
+                "range": [
+                  1359,
+                  1368
+                ],
+                "loc": {
+                  "start": {
+                    "line": 50,
+                    "column": 33
+                  },
+                  "end": {
+                    "line": 50,
+                    "column": 42
+                  }
+                }
+              },
+              "arguments": [
+                {
+                  "type": "Identifier",
+                  "name": "directory",
+                  "range": [
+                    1369,
+                    1378
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 50,
+                      "column": 43
+                    },
+                    "end": {
+                      "line": 50,
+                      "column": 52
+                    }
+                  }
+                },
+                {
+                  "type": "Literal",
+                  "value": "alpha.txt",
+                  "raw": "\"alpha.txt\"",
+                  "range": [
+                    1380,
+                    1391
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 50,
+                      "column": 54
+                    },
+                    "end": {
+                      "line": 50,
+                      "column": 65
+                    }
+                  }
+                }
+              ],
+              "range": [
+                1359,
+                1392
+              ],
+              "loc": {
+                "start": {
+                  "line": 50,
+                  "column": 33
+                },
+                "end": {
+                  "line": 50,
+                  "column": 66
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": true,
+              "raw": "true",
+              "range": [
+                1394,
+                1398
+              ],
+              "loc": {
+                "start": {
+                  "line": 50,
+                  "column": 68
+                },
+                "end": {
+                  "line": 50,
+                  "column": 72
+                }
+              }
+            }
+          ],
+          "range": [
+            1347,
+            1399
+          ],
+          "loc": {
+            "start": {
+              "line": 50,
+              "column": 21
+            },
+            "end": {
+              "line": 50,
+              "column": 73
+            }
+          }
+        },
+        "range": [
+          1338,
+          1399
+        ],
+        "loc": {
+          "start": {
+            "line": 50,
+            "column": 12
+          },
+          "end": {
+            "line": 50,
+            "column": 73
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "type": "ReturnStatement",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 61,
+          "column": 4
+        },
+        "end": {
+          "line": 61,
+          "column": 18
+        }
+      },
+      "astNode": {
+        "type": "ReturnStatement",
+        "argument": {
+          "type": "Identifier",
+          "name": "result",
+          "range": [
+            1687,
+            1693
+          ],
+          "loc": {
+            "start": {
+              "line": 61,
+              "column": 11
+            },
+            "end": {
+              "line": 61,
+              "column": 17
+            }
+          }
+        },
+        "range": [
+          1680,
+          1694
+        ],
+        "loc": {
+          "start": {
+            "line": 61,
+            "column": 4
+          },
+          "end": {
+            "line": 61,
+            "column": 18
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "type": "exit",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": null,
+      "astNode": null
+    },
+    {
+      "id": 6,
+      "type": "BinaryExpression",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 51,
+          "column": 19
+        },
+        "end": {
+          "line": 51,
+          "column": 39
+        }
+      },
+      "astNode": {
+        "type": "BinaryExpression",
+        "operator": "===",
+        "left": {
+          "type": "Identifier",
+          "name": "mode",
+          "range": [
+            1420,
+            1424
+          ],
+          "loc": {
+            "start": {
+              "line": 51,
+              "column": 19
+            },
+            "end": {
+              "line": 51,
+              "column": 23
+            }
+          }
+        },
+        "right": {
+          "type": "Literal",
+          "value": "directory",
+          "raw": "\"directory\"",
+          "range": [
+            1429,
+            1440
+          ],
+          "loc": {
+            "start": {
+              "line": 51,
+              "column": 28
+            },
+            "end": {
+              "line": 51,
+              "column": 39
+            }
+          }
+        },
+        "range": [
+          1420,
+          1440
+        ],
+        "loc": {
+          "start": {
+            "line": 51,
+            "column": 19
+          },
+          "end": {
+            "line": 51,
+            "column": 39
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "type": "AssignmentExpression",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 52,
+          "column": 12
+        },
+        "end": {
+          "line": 52,
+          "column": 51
+        }
+      },
+      "astNode": {
+        "type": "AssignmentExpression",
+        "operator": "=",
+        "left": {
+          "type": "Identifier",
+          "name": "result",
+          "range": [
+            1456,
+            1462
+          ],
+          "loc": {
+            "start": {
+              "line": 52,
+              "column": 12
+            },
+            "end": {
+              "line": 52,
+              "column": 18
+            }
+          }
+        },
+        "right": {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "inspectDirectory",
+            "range": [
+              1465,
+              1481
+            ],
+            "loc": {
+              "start": {
+                "line": 52,
+                "column": 21
+              },
+              "end": {
+                "line": 52,
+                "column": 37
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                1482,
+                1491
+              ],
+              "loc": {
+                "start": {
+                  "line": 52,
+                  "column": 38
+                },
+                "end": {
+                  "line": 52,
+                  "column": 47
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": 5,
+              "raw": "5",
+              "range": [
+                1493,
+                1494
+              ],
+              "loc": {
+                "start": {
+                  "line": 52,
+                  "column": 49
+                },
+                "end": {
+                  "line": 52,
+                  "column": 50
+                }
+              }
+            }
+          ],
+          "range": [
+            1465,
+            1495
+          ],
+          "loc": {
+            "start": {
+              "line": 52,
+              "column": 21
+            },
+            "end": {
+              "line": 52,
+              "column": 51
+            }
+          }
+        },
+        "range": [
+          1456,
+          1495
+        ],
+        "loc": {
+          "start": {
+            "line": 52,
+            "column": 12
+          },
+          "end": {
+            "line": 52,
+            "column": 51
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "type": "AssignmentExpression",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 54,
+          "column": 12
+        },
+        "end": {
+          "line": 54,
+          "column": 45
+        }
+      },
+      "astNode": {
+        "type": "AssignmentExpression",
+        "operator": "=",
+        "left": {
+          "type": "Identifier",
+          "name": "result",
+          "range": [
+            1526,
+            1532
+          ],
+          "loc": {
+            "start": {
+              "line": 54,
+              "column": 12
+            },
+            "end": {
+              "line": 54,
+              "column": 18
+            }
+          }
+        },
+        "right": {
+          "type": "CallExpression",
+          "callee": {
+            "type": "MemberExpression",
+            "computed": false,
+            "object": {
+              "type": "Identifier",
+              "name": "fs",
+              "range": [
+                1535,
+                1537
+              ],
+              "loc": {
+                "start": {
+                  "line": 54,
+                  "column": 21
+                },
+                "end": {
+                  "line": 54,
+                  "column": 23
+                }
+              }
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "accessSync",
+              "range": [
+                1538,
+                1548
+              ],
+              "loc": {
+                "start": {
+                  "line": 54,
+                  "column": 24
+                },
+                "end": {
+                  "line": 54,
+                  "column": 34
+                }
+              }
+            },
+            "range": [
+              1535,
+              1548
+            ],
+            "loc": {
+              "start": {
+                "line": 54,
+                "column": 21
+              },
+              "end": {
+                "line": 54,
+                "column": 34
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                1549,
+                1558
+              ],
+              "loc": {
+                "start": {
+                  "line": 54,
+                  "column": 35
+                },
+                "end": {
+                  "line": 54,
+                  "column": 44
+                }
+              }
+            }
+          ],
+          "range": [
+            1535,
+            1559
+          ],
+          "loc": {
+            "start": {
+              "line": 54,
+              "column": 21
+            },
+            "end": {
+              "line": 54,
+              "column": 45
+            }
+          }
+        },
+        "range": [
+          1526,
+          1559
+        ],
+        "loc": {
+          "start": {
+            "line": 54,
+            "column": 12
+          },
+          "end": {
+            "line": 54,
+            "column": 45
+          }
+        }
+      }
+    },
+    {
+      "id": 9,
+      "type": "CatchClause",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 56,
+          "column": 6
+        },
+        "end": {
+          "line": 59,
+          "column": 5
+        }
+      },
+      "astNode": {
+        "type": "CatchClause",
+        "param": {
+          "type": "Identifier",
+          "name": "error",
+          "range": [
+            1584,
+            1589
+          ],
+          "loc": {
+            "start": {
+              "line": 56,
+              "column": 13
+            },
+            "end": {
+              "line": 56,
+              "column": 18
+            }
+          }
+        },
+        "body": {
+          "type": "BlockStatement",
+          "body": [
+            {
+              "type": "ExpressionStatement",
+              "expression": {
+                "type": "CallExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "computed": false,
+                  "object": {
+                    "type": "Identifier",
+                    "name": "console",
+                    "range": [
+                      1601,
+                      1608
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 57,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 57,
+                        "column": 15
+                      }
+                    }
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "log",
+                    "range": [
+                      1609,
+                      1612
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 57,
+                        "column": 16
+                      },
+                      "end": {
+                        "line": 57,
+                        "column": 19
+                      }
+                    }
+                  },
+                  "range": [
+                    1601,
+                    1612
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 57,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 57,
+                      "column": 19
+                    }
+                  }
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": "Operation failed:",
+                    "raw": "\"Operation failed:\"",
+                    "range": [
+                      1613,
+                      1632
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 57,
+                        "column": 20
+                      },
+                      "end": {
+                        "line": 57,
+                        "column": 39
+                      }
+                    }
+                  },
+                  {
+                    "type": "MemberExpression",
+                    "computed": false,
+                    "object": {
+                      "type": "Identifier",
+                      "name": "error",
+                      "range": [
+                        1634,
+                        1639
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 57,
+                          "column": 41
+                        },
+                        "end": {
+                          "line": 57,
+                          "column": 46
+                        }
+                      }
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "message",
+                      "range": [
+                        1640,
+                        1647
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 57,
+                          "column": 47
+                        },
+                        "end": {
+                          "line": 57,
+                          "column": 54
+                        }
+                      }
+                    },
+                    "range": [
+                      1634,
+                      1647
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 57,
+                        "column": 41
+                      },
+                      "end": {
+                        "line": 57,
+                        "column": 54
+                      }
+                    }
+                  }
+                ],
+                "range": [
+                  1601,
+                  1648
+                ],
+                "loc": {
+                  "start": {
+                    "line": 57,
+                    "column": 8
+                  },
+                  "end": {
+                    "line": 57,
+                    "column": 55
+                  }
+                }
+              },
+              "range": [
+                1601,
+                1649
+              ],
+              "loc": {
+                "start": {
+                  "line": 57,
+                  "column": 8
+                },
+                "end": {
+                  "line": 57,
+                  "column": 56
+                }
+              }
+            },
+            {
+              "type": "ReturnStatement",
+              "argument": {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 1,
+                  "raw": "1",
+                  "range": [
+                    1666,
+                    1667
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 58,
+                      "column": 16
+                    },
+                    "end": {
+                      "line": 58,
+                      "column": 17
+                    }
+                  }
+                },
+                "prefix": true,
+                "range": [
+                  1665,
+                  1667
+                ],
+                "loc": {
+                  "start": {
+                    "line": 58,
+                    "column": 15
+                  },
+                  "end": {
+                    "line": 58,
+                    "column": 17
+                  }
+                }
+              },
+              "range": [
+                1658,
+                1668
+              ],
+              "loc": {
+                "start": {
+                  "line": 58,
+                  "column": 8
+                },
+                "end": {
+                  "line": 58,
+                  "column": 18
+                }
+              }
+            }
+          ],
+          "range": [
+            1591,
+            1674
+          ],
+          "loc": {
+            "start": {
+              "line": 56,
+              "column": 20
+            },
+            "end": {
+              "line": 59,
+              "column": 5
+            }
+          }
+        },
+        "range": [
+          1577,
+          1674
+        ],
+        "loc": {
+          "start": {
+            "line": 56,
+            "column": 6
+          },
+          "end": {
+            "line": 59,
+            "column": 5
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "type": "CallExpression",
+      "callee": "log",
+      "obj": "console",
+      "params": [
+        {
+          "type": "Literal",
+          "value": "Operation failed:",
+          "raw": "\"Operation failed:\"",
+          "range": [
+            1613,
+            1632
+          ],
+          "loc": {
+            "start": {
+              "line": 57,
+              "column": 20
+            },
+            "end": {
+              "line": 57,
+              "column": 39
+            }
+          }
+        },
+        {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "error",
+            "range": [
+              1634,
+              1639
+            ],
+            "loc": {
+              "start": {
+                "line": 57,
+                "column": 41
+              },
+              "end": {
+                "line": 57,
+                "column": 46
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "message",
+            "range": [
+              1640,
+              1647
+            ],
+            "loc": {
+              "start": {
+                "line": 57,
+                "column": 47
+              },
+              "end": {
+                "line": 57,
+                "column": 54
+              }
+            }
+          },
+          "range": [
+            1634,
+            1647
+          ],
+          "loc": {
+            "start": {
+              "line": 57,
+              "column": 41
+            },
+            "end": {
+              "line": 57,
+              "column": 54
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 57,
+          "column": 8
+        },
+        "end": {
+          "line": 57,
+          "column": 55
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "console",
+            "range": [
+              1601,
+              1608
+            ],
+            "loc": {
+              "start": {
+                "line": 57,
+                "column": 8
+              },
+              "end": {
+                "line": 57,
+                "column": 15
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "log",
+            "range": [
+              1609,
+              1612
+            ],
+            "loc": {
+              "start": {
+                "line": 57,
+                "column": 16
+              },
+              "end": {
+                "line": 57,
+                "column": 19
+              }
+            }
+          },
+          "range": [
+            1601,
+            1612
+          ],
+          "loc": {
+            "start": {
+              "line": 57,
+              "column": 8
+            },
+            "end": {
+              "line": 57,
+              "column": 19
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": "Operation failed:",
+            "raw": "\"Operation failed:\"",
+            "range": [
+              1613,
+              1632
+            ],
+            "loc": {
+              "start": {
+                "line": 57,
+                "column": 20
+              },
+              "end": {
+                "line": 57,
+                "column": 39
+              }
+            }
+          },
+          {
+            "type": "MemberExpression",
+            "computed": false,
+            "object": {
+              "type": "Identifier",
+              "name": "error",
+              "range": [
+                1634,
+                1639
+              ],
+              "loc": {
+                "start": {
+                  "line": 57,
+                  "column": 41
+                },
+                "end": {
+                  "line": 57,
+                  "column": 46
+                }
+              }
+            },
+            "property": {
+              "type": "Identifier",
+              "name": "message",
+              "range": [
+                1640,
+                1647
+              ],
+              "loc": {
+                "start": {
+                  "line": 57,
+                  "column": 47
+                },
+                "end": {
+                  "line": 57,
+                  "column": 54
+                }
+              }
+            },
+            "range": [
+              1634,
+              1647
+            ],
+            "loc": {
+              "start": {
+                "line": 57,
+                "column": 41
+              },
+              "end": {
+                "line": 57,
+                "column": 54
+              }
+            }
+          }
+        ],
+        "range": [
+          1601,
+          1648
+        ],
+        "loc": {
+          "start": {
+            "line": 57,
+            "column": 8
+          },
+          "end": {
+            "line": 57,
+            "column": 55
+          }
+        }
+      }
+    },
+    {
+      "id": 11,
+      "type": "ReturnStatement",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 58,
+          "column": 8
+        },
+        "end": {
+          "line": 58,
+          "column": 18
+        }
+      },
+      "astNode": {
+        "type": "ReturnStatement",
+        "argument": {
+          "type": "UnaryExpression",
+          "operator": "-",
+          "argument": {
+            "type": "Literal",
+            "value": 1,
+            "raw": "1",
+            "range": [
+              1666,
+              1667
+            ],
+            "loc": {
+              "start": {
+                "line": 58,
+                "column": 16
+              },
+              "end": {
+                "line": 58,
+                "column": 17
+              }
+            }
+          },
+          "prefix": true,
+          "range": [
+            1665,
+            1667
+          ],
+          "loc": {
+            "start": {
+              "line": 58,
+              "column": 15
+            },
+            "end": {
+              "line": 58,
+              "column": 17
+            }
+          }
+        },
+        "range": [
+          1658,
+          1668
+        ],
+        "loc": {
+          "start": {
+            "line": 58,
+            "column": 8
+          },
+          "end": {
+            "line": 58,
+            "column": 18
+          }
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "type": "normal"
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "type": "normal"
+    },
+    {
+      "source": 2,
+      "target": 9,
+      "type": "exception"
+    },
+    {
+      "source": 2,
+      "target": 6,
+      "type": "false"
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "type": "true"
+    },
+    {
+      "source": 3,
+      "target": 9,
+      "type": "exception"
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "type": "normal"
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "type": "normal"
+    },
+    {
+      "source": 6,
+      "target": 9,
+      "type": "exception"
+    },
+    {
+      "source": 6,
+      "target": 8,
+      "type": "false"
+    },
+    {
+      "source": 6,
+      "target": 7,
+      "type": "true"
+    },
+    {
+      "source": 7,
+      "target": 9,
+      "type": "exception"
+    },
+    {
+      "source": 7,
+      "target": 4,
+      "type": "normal"
+    },
+    {
+      "source": 8,
+      "target": 9,
+      "type": "exception"
+    },
+    {
+      "source": 8,
+      "target": 4,
+      "type": "normal"
+    },
+    {
+      "source": 9,
+      "target": 10,
+      "type": "normal"
+    },
+    {
+      "source": 10,
+      "target": 5,
+      "type": "exception"
+    },
+    {
+      "source": 10,
+      "target": 11,
+      "type": "normal"
+    },
+    {
+      "source": 11,
+      "target": 5,
+      "type": "normal"
+    }
+  ]
+}

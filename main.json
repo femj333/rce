@@ -1,0 +1,3497 @@
+{
+  "function": "main",
+  "nodes": [
+    {
+      "id": 0,
+      "type": "entry",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": null,
+      "astNode": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "VariableDeclaration",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "directory",
+                  "range": [
+                    2136,
+                    2145
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 77,
+                      "column": 10
+                    },
+                    "end": {
+                      "line": 77,
+                      "column": 19
+                    }
+                  }
+                },
+                "init": {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "computed": false,
+                    "object": {
+                      "type": "Identifier",
+                      "name": "fs",
+                      "range": [
+                        2148,
+                        2150
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 77,
+                          "column": 22
+                        },
+                        "end": {
+                          "line": 77,
+                          "column": 24
+                        }
+                      }
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "mkdtempSync",
+                      "range": [
+                        2151,
+                        2162
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 77,
+                          "column": 25
+                        },
+                        "end": {
+                          "line": 77,
+                          "column": 36
+                        }
+                      }
+                    },
+                    "range": [
+                      2148,
+                      2162
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 77,
+                        "column": 22
+                      },
+                      "end": {
+                        "line": 77,
+                        "column": 36
+                      }
+                    }
+                  },
+                  "arguments": [
+                    {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "computed": false,
+                        "object": {
+                          "type": "Identifier",
+                          "name": "path",
+                          "range": [
+                            2163,
+                            2167
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 77,
+                              "column": 37
+                            },
+                            "end": {
+                              "line": 77,
+                              "column": 41
+                            }
+                          }
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "join",
+                          "range": [
+                            2168,
+                            2172
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 77,
+                              "column": 42
+                            },
+                            "end": {
+                              "line": 77,
+                              "column": 46
+                            }
+                          }
+                        },
+                        "range": [
+                          2163,
+                          2172
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 77,
+                            "column": 37
+                          },
+                          "end": {
+                            "line": 77,
+                            "column": 46
+                          }
+                        }
+                      },
+                      "arguments": [
+                        {
+                          "type": "CallExpression",
+                          "callee": {
+                            "type": "MemberExpression",
+                            "computed": false,
+                            "object": {
+                              "type": "Identifier",
+                              "name": "os",
+                              "range": [
+                                2173,
+                                2175
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 77,
+                                  "column": 47
+                                },
+                                "end": {
+                                  "line": 77,
+                                  "column": 49
+                                }
+                              }
+                            },
+                            "property": {
+                              "type": "Identifier",
+                              "name": "tmpdir",
+                              "range": [
+                                2176,
+                                2182
+                              ],
+                              "loc": {
+                                "start": {
+                                  "line": 77,
+                                  "column": 50
+                                },
+                                "end": {
+                                  "line": 77,
+                                  "column": 56
+                                }
+                              }
+                            },
+                            "range": [
+                              2173,
+                              2182
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 77,
+                                "column": 47
+                              },
+                              "end": {
+                                "line": 77,
+                                "column": 56
+                              }
+                            }
+                          },
+                          "arguments": [],
+                          "range": [
+                            2173,
+                            2184
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 77,
+                              "column": 47
+                            },
+                            "end": {
+                              "line": 77,
+                              "column": 58
+                            }
+                          }
+                        },
+                        {
+                          "type": "Literal",
+                          "value": "dfa-stress-",
+                          "raw": "\"dfa-stress-\"",
+                          "range": [
+                            2186,
+                            2199
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 77,
+                              "column": 60
+                            },
+                            "end": {
+                              "line": 77,
+                              "column": 73
+                            }
+                          }
+                        }
+                      ],
+                      "range": [
+                        2163,
+                        2200
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 77,
+                          "column": 37
+                        },
+                        "end": {
+                          "line": 77,
+                          "column": 74
+                        }
+                      }
+                    }
+                  ],
+                  "range": [
+                    2148,
+                    2201
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 77,
+                      "column": 22
+                    },
+                    "end": {
+                      "line": 77,
+                      "column": 75
+                    }
+                  }
+                },
+                "range": [
+                  2136,
+                  2201
+                ],
+                "loc": {
+                  "start": {
+                    "line": 77,
+                    "column": 10
+                  },
+                  "end": {
+                    "line": 77,
+                    "column": 75
+                  }
+                }
+              }
+            ],
+            "kind": "const",
+            "range": [
+              2130,
+              2202
+            ],
+            "loc": {
+              "start": {
+                "line": 77,
+                "column": 4
+              },
+              "end": {
+                "line": 77,
+                "column": 76
+              }
+            }
+          },
+          {
+            "type": "VariableDeclaration",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "file",
+                  "range": [
+                    2213,
+                    2217
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 78,
+                      "column": 10
+                    },
+                    "end": {
+                      "line": 78,
+                      "column": 14
+                    }
+                  }
+                },
+                "init": {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "computed": false,
+                    "object": {
+                      "type": "Identifier",
+                      "name": "path",
+                      "range": [
+                        2220,
+                        2224
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 78,
+                          "column": 17
+                        },
+                        "end": {
+                          "line": 78,
+                          "column": 21
+                        }
+                      }
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "join",
+                      "range": [
+                        2225,
+                        2229
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 78,
+                          "column": 22
+                        },
+                        "end": {
+                          "line": 78,
+                          "column": 26
+                        }
+                      }
+                    },
+                    "range": [
+                      2220,
+                      2229
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 78,
+                        "column": 17
+                      },
+                      "end": {
+                        "line": 78,
+                        "column": 26
+                      }
+                    }
+                  },
+                  "arguments": [
+                    {
+                      "type": "Identifier",
+                      "name": "directory",
+                      "range": [
+                        2230,
+                        2239
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 78,
+                          "column": 27
+                        },
+                        "end": {
+                          "line": 78,
+                          "column": 36
+                        }
+                      }
+                    },
+                    {
+                      "type": "Literal",
+                      "value": "alpha.txt",
+                      "raw": "\"alpha.txt\"",
+                      "range": [
+                        2241,
+                        2252
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 78,
+                          "column": 38
+                        },
+                        "end": {
+                          "line": 78,
+                          "column": 49
+                        }
+                      }
+                    }
+                  ],
+                  "range": [
+                    2220,
+                    2253
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 78,
+                      "column": 17
+                    },
+                    "end": {
+                      "line": 78,
+                      "column": 50
+                    }
+                  }
+                },
+                "range": [
+                  2213,
+                  2253
+                ],
+                "loc": {
+                  "start": {
+                    "line": 78,
+                    "column": 10
+                  },
+                  "end": {
+                    "line": 78,
+                    "column": 50
+                  }
+                }
+              }
+            ],
+            "kind": "const",
+            "range": [
+              2207,
+              2254
+            ],
+            "loc": {
+              "start": {
+                "line": 78,
+                "column": 4
+              },
+              "end": {
+                "line": 78,
+                "column": 51
+              }
+            }
+          },
+          {
+            "type": "TryStatement",
+            "block": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "computed": false,
+                      "object": {
+                        "type": "Identifier",
+                        "name": "fs",
+                        "range": [
+                          2274,
+                          2276
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 81,
+                            "column": 8
+                          },
+                          "end": {
+                            "line": 81,
+                            "column": 10
+                          }
+                        }
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "writeFileSync",
+                        "range": [
+                          2277,
+                          2290
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 81,
+                            "column": 11
+                          },
+                          "end": {
+                            "line": 81,
+                            "column": 24
+                          }
+                        }
+                      },
+                      "range": [
+                        2274,
+                        2290
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 81,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 81,
+                          "column": 24
+                        }
+                      }
+                    },
+                    "arguments": [
+                      {
+                        "type": "Identifier",
+                        "name": "file",
+                        "range": [
+                          2291,
+                          2295
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 81,
+                            "column": 25
+                          },
+                          "end": {
+                            "line": 81,
+                            "column": 29
+                          }
+                        }
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "Node.js DFA testing\n",
+                        "raw": "\"Node.js DFA testing\\n\"",
+                        "range": [
+                          2297,
+                          2320
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 81,
+                            "column": 31
+                          },
+                          "end": {
+                            "line": 81,
+                            "column": 54
+                          }
+                        }
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "utf8",
+                        "raw": "\"utf8\"",
+                        "range": [
+                          2322,
+                          2328
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 81,
+                            "column": 56
+                          },
+                          "end": {
+                            "line": 81,
+                            "column": 62
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      2274,
+                      2329
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 81,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 81,
+                        "column": 63
+                      }
+                    }
+                  },
+                  "range": [
+                    2274,
+                    2330
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 81,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 81,
+                      "column": 64
+                    }
+                  }
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "computed": false,
+                      "object": {
+                        "type": "Identifier",
+                        "name": "console",
+                        "range": [
+                          2339,
+                          2346
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 82,
+                            "column": 8
+                          },
+                          "end": {
+                            "line": 82,
+                            "column": 15
+                          }
+                        }
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "log",
+                        "range": [
+                          2347,
+                          2350
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 82,
+                            "column": 16
+                          },
+                          "end": {
+                            "line": 82,
+                            "column": 19
+                          }
+                        }
+                      },
+                      "range": [
+                        2339,
+                        2350
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 82,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 82,
+                          "column": 19
+                        }
+                      }
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": "File mode:",
+                        "raw": "\"File mode:\"",
+                        "range": [
+                          2351,
+                          2363
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 82,
+                            "column": 20
+                          },
+                          "end": {
+                            "line": 82,
+                            "column": 32
+                          }
+                        }
+                      },
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "Identifier",
+                          "name": "chooseOperation",
+                          "range": [
+                            2365,
+                            2380
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 82,
+                              "column": 34
+                            },
+                            "end": {
+                              "line": 82,
+                              "column": 49
+                            }
+                          }
+                        },
+                        "arguments": [
+                          {
+                            "type": "Identifier",
+                            "name": "directory",
+                            "range": [
+                              2381,
+                              2390
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 82,
+                                "column": 50
+                              },
+                              "end": {
+                                "line": 82,
+                                "column": 59
+                              }
+                            }
+                          },
+                          {
+                            "type": "Literal",
+                            "value": "file",
+                            "raw": "\"file\"",
+                            "range": [
+                              2392,
+                              2398
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 82,
+                                "column": 61
+                              },
+                              "end": {
+                                "line": 82,
+                                "column": 67
+                              }
+                            }
+                          }
+                        ],
+                        "range": [
+                          2365,
+                          2399
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 82,
+                            "column": 34
+                          },
+                          "end": {
+                            "line": 82,
+                            "column": 68
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      2339,
+                      2400
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 82,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 82,
+                        "column": 69
+                      }
+                    }
+                  },
+                  "range": [
+                    2339,
+                    2401
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 82,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 82,
+                      "column": 70
+                    }
+                  }
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "computed": false,
+                      "object": {
+                        "type": "Identifier",
+                        "name": "console",
+                        "range": [
+                          2410,
+                          2417
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 83,
+                            "column": 8
+                          },
+                          "end": {
+                            "line": 83,
+                            "column": 15
+                          }
+                        }
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "log",
+                        "range": [
+                          2418,
+                          2421
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 83,
+                            "column": 16
+                          },
+                          "end": {
+                            "line": 83,
+                            "column": 19
+                          }
+                        }
+                      },
+                      "range": [
+                        2410,
+                        2421
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 83,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 83,
+                          "column": 19
+                        }
+                      }
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": "Directory mode:",
+                        "raw": "\"Directory mode:\"",
+                        "range": [
+                          2422,
+                          2439
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 83,
+                            "column": 20
+                          },
+                          "end": {
+                            "line": 83,
+                            "column": 37
+                          }
+                        }
+                      },
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "Identifier",
+                          "name": "chooseOperation",
+                          "range": [
+                            2441,
+                            2456
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 83,
+                              "column": 39
+                            },
+                            "end": {
+                              "line": 83,
+                              "column": 54
+                            }
+                          }
+                        },
+                        "arguments": [
+                          {
+                            "type": "Identifier",
+                            "name": "directory",
+                            "range": [
+                              2457,
+                              2466
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 83,
+                                "column": 55
+                              },
+                              "end": {
+                                "line": 83,
+                                "column": 64
+                              }
+                            }
+                          },
+                          {
+                            "type": "Literal",
+                            "value": "directory",
+                            "raw": "\"directory\"",
+                            "range": [
+                              2468,
+                              2479
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 83,
+                                "column": 66
+                              },
+                              "end": {
+                                "line": 83,
+                                "column": 77
+                              }
+                            }
+                          }
+                        ],
+                        "range": [
+                          2441,
+                          2480
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 83,
+                            "column": 39
+                          },
+                          "end": {
+                            "line": 83,
+                            "column": 78
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      2410,
+                      2481
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 83,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 83,
+                        "column": 79
+                      }
+                    }
+                  },
+                  "range": [
+                    2410,
+                    2482
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 83,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 83,
+                      "column": 80
+                    }
+                  }
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "computed": false,
+                      "object": {
+                        "type": "Identifier",
+                        "name": "console",
+                        "range": [
+                          2491,
+                          2498
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 84,
+                            "column": 8
+                          },
+                          "end": {
+                            "line": 84,
+                            "column": 15
+                          }
+                        }
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "log",
+                        "range": [
+                          2499,
+                          2502
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 84,
+                            "column": 16
+                          },
+                          "end": {
+                            "line": 84,
+                            "column": 19
+                          }
+                        }
+                      },
+                      "range": [
+                        2491,
+                        2502
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 84,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 84,
+                          "column": 19
+                        }
+                      }
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": "Fallback mode:",
+                        "raw": "\"Fallback mode:\"",
+                        "range": [
+                          2503,
+                          2519
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 84,
+                            "column": 20
+                          },
+                          "end": {
+                            "line": 84,
+                            "column": 36
+                          }
+                        }
+                      },
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "Identifier",
+                          "name": "chooseOperation",
+                          "range": [
+                            2521,
+                            2536
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 84,
+                              "column": 38
+                            },
+                            "end": {
+                              "line": 84,
+                              "column": 53
+                            }
+                          }
+                        },
+                        "arguments": [
+                          {
+                            "type": "Identifier",
+                            "name": "directory",
+                            "range": [
+                              2537,
+                              2546
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 84,
+                                "column": 54
+                              },
+                              "end": {
+                                "line": 84,
+                                "column": 63
+                              }
+                            }
+                          },
+                          {
+                            "type": "Literal",
+                            "value": "other",
+                            "raw": "\"other\"",
+                            "range": [
+                              2548,
+                              2555
+                            ],
+                            "loc": {
+                              "start": {
+                                "line": 84,
+                                "column": 65
+                              },
+                              "end": {
+                                "line": 84,
+                                "column": 72
+                              }
+                            }
+                          }
+                        ],
+                        "range": [
+                          2521,
+                          2556
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 84,
+                            "column": 38
+                          },
+                          "end": {
+                            "line": 84,
+                            "column": 73
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      2491,
+                      2557
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 84,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 84,
+                        "column": 74
+                      }
+                    }
+                  },
+                  "range": [
+                    2491,
+                    2558
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 84,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 84,
+                      "column": 75
+                    }
+                  }
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "Identifier",
+                      "name": "asyncProbe",
+                      "range": [
+                        2567,
+                        2577
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 85,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 85,
+                          "column": 18
+                        }
+                      }
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": ".",
+                        "raw": "\".\"",
+                        "range": [
+                          2578,
+                          2581
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 85,
+                            "column": 19
+                          },
+                          "end": {
+                            "line": 85,
+                            "column": 22
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      2567,
+                      2582
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 85,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 85,
+                        "column": 23
+                      }
+                    }
+                  },
+                  "range": [
+                    2567,
+                    2583
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 85,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 85,
+                      "column": 24
+                    }
+                  }
+                }
+              ],
+              "range": [
+                2264,
+                2589
+              ],
+              "loc": {
+                "start": {
+                  "line": 80,
+                  "column": 8
+                },
+                "end": {
+                  "line": 86,
+                  "column": 5
+                }
+              }
+            },
+            "handler": null,
+            "finalizer": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "computed": false,
+                      "object": {
+                        "type": "Identifier",
+                        "name": "fs",
+                        "range": [
+                          2732,
+                          2734
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 89,
+                            "column": 8
+                          },
+                          "end": {
+                            "line": 89,
+                            "column": 10
+                          }
+                        }
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "unlinkSync",
+                        "range": [
+                          2735,
+                          2745
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 89,
+                            "column": 11
+                          },
+                          "end": {
+                            "line": 89,
+                            "column": 21
+                          }
+                        }
+                      },
+                      "range": [
+                        2732,
+                        2745
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 89,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 89,
+                          "column": 21
+                        }
+                      }
+                    },
+                    "arguments": [
+                      {
+                        "type": "Identifier",
+                        "name": "file",
+                        "range": [
+                          2746,
+                          2750
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 89,
+                            "column": 22
+                          },
+                          "end": {
+                            "line": 89,
+                            "column": 26
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      2732,
+                      2751
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 89,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 89,
+                        "column": 27
+                      }
+                    }
+                  },
+                  "range": [
+                    2732,
+                    2752
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 89,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 89,
+                      "column": 28
+                    }
+                  }
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "computed": false,
+                      "object": {
+                        "type": "Identifier",
+                        "name": "fs",
+                        "range": [
+                          2761,
+                          2763
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 90,
+                            "column": 8
+                          },
+                          "end": {
+                            "line": 90,
+                            "column": 10
+                          }
+                        }
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "rmdirSync",
+                        "range": [
+                          2764,
+                          2773
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 90,
+                            "column": 11
+                          },
+                          "end": {
+                            "line": 90,
+                            "column": 20
+                          }
+                        }
+                      },
+                      "range": [
+                        2761,
+                        2773
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 90,
+                          "column": 8
+                        },
+                        "end": {
+                          "line": 90,
+                          "column": 20
+                        }
+                      }
+                    },
+                    "arguments": [
+                      {
+                        "type": "Identifier",
+                        "name": "directory",
+                        "range": [
+                          2774,
+                          2783
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 90,
+                            "column": 21
+                          },
+                          "end": {
+                            "line": 90,
+                            "column": 30
+                          }
+                        }
+                      }
+                    ],
+                    "range": [
+                      2761,
+                      2784
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 90,
+                        "column": 8
+                      },
+                      "end": {
+                        "line": 90,
+                        "column": 31
+                      }
+                    }
+                  },
+                  "range": [
+                    2761,
+                    2785
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 90,
+                      "column": 8
+                    },
+                    "end": {
+                      "line": 90,
+                      "column": 32
+                    }
+                  }
+                }
+              ],
+              "range": [
+                2598,
+                2791
+              ],
+              "loc": {
+                "start": {
+                  "line": 86,
+                  "column": 14
+                },
+                "end": {
+                  "line": 91,
+                  "column": 5
+                }
+              }
+            },
+            "range": [
+              2260,
+              2791
+            ],
+            "loc": {
+              "start": {
+                "line": 80,
+                "column": 4
+              },
+              "end": {
+                "line": 91,
+                "column": 5
+              }
+            }
+          }
+        ],
+        "range": [
+          2124,
+          2793
+        ],
+        "loc": {
+          "start": {
+            "line": 76,
+            "column": 16
+          },
+          "end": {
+            "line": 92,
+            "column": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 1,
+      "type": "VariableDeclaration",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 77,
+          "column": 4
+        },
+        "end": {
+          "line": 77,
+          "column": 76
+        }
+      },
+      "astNode": {
+        "type": "VariableDeclaration",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                2136,
+                2145
+              ],
+              "loc": {
+                "start": {
+                  "line": 77,
+                  "column": 10
+                },
+                "end": {
+                  "line": 77,
+                  "column": 19
+                }
+              }
+            },
+            "init": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "computed": false,
+                "object": {
+                  "type": "Identifier",
+                  "name": "fs",
+                  "range": [
+                    2148,
+                    2150
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 77,
+                      "column": 22
+                    },
+                    "end": {
+                      "line": 77,
+                      "column": 24
+                    }
+                  }
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "mkdtempSync",
+                  "range": [
+                    2151,
+                    2162
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 77,
+                      "column": 25
+                    },
+                    "end": {
+                      "line": 77,
+                      "column": 36
+                    }
+                  }
+                },
+                "range": [
+                  2148,
+                  2162
+                ],
+                "loc": {
+                  "start": {
+                    "line": 77,
+                    "column": 22
+                  },
+                  "end": {
+                    "line": 77,
+                    "column": 36
+                  }
+                }
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "computed": false,
+                    "object": {
+                      "type": "Identifier",
+                      "name": "path",
+                      "range": [
+                        2163,
+                        2167
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 77,
+                          "column": 37
+                        },
+                        "end": {
+                          "line": 77,
+                          "column": 41
+                        }
+                      }
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "join",
+                      "range": [
+                        2168,
+                        2172
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 77,
+                          "column": 42
+                        },
+                        "end": {
+                          "line": 77,
+                          "column": 46
+                        }
+                      }
+                    },
+                    "range": [
+                      2163,
+                      2172
+                    ],
+                    "loc": {
+                      "start": {
+                        "line": 77,
+                        "column": 37
+                      },
+                      "end": {
+                        "line": 77,
+                        "column": 46
+                      }
+                    }
+                  },
+                  "arguments": [
+                    {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "computed": false,
+                        "object": {
+                          "type": "Identifier",
+                          "name": "os",
+                          "range": [
+                            2173,
+                            2175
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 77,
+                              "column": 47
+                            },
+                            "end": {
+                              "line": 77,
+                              "column": 49
+                            }
+                          }
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "tmpdir",
+                          "range": [
+                            2176,
+                            2182
+                          ],
+                          "loc": {
+                            "start": {
+                              "line": 77,
+                              "column": 50
+                            },
+                            "end": {
+                              "line": 77,
+                              "column": 56
+                            }
+                          }
+                        },
+                        "range": [
+                          2173,
+                          2182
+                        ],
+                        "loc": {
+                          "start": {
+                            "line": 77,
+                            "column": 47
+                          },
+                          "end": {
+                            "line": 77,
+                            "column": 56
+                          }
+                        }
+                      },
+                      "arguments": [],
+                      "range": [
+                        2173,
+                        2184
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 77,
+                          "column": 47
+                        },
+                        "end": {
+                          "line": 77,
+                          "column": 58
+                        }
+                      }
+                    },
+                    {
+                      "type": "Literal",
+                      "value": "dfa-stress-",
+                      "raw": "\"dfa-stress-\"",
+                      "range": [
+                        2186,
+                        2199
+                      ],
+                      "loc": {
+                        "start": {
+                          "line": 77,
+                          "column": 60
+                        },
+                        "end": {
+                          "line": 77,
+                          "column": 73
+                        }
+                      }
+                    }
+                  ],
+                  "range": [
+                    2163,
+                    2200
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 77,
+                      "column": 37
+                    },
+                    "end": {
+                      "line": 77,
+                      "column": 74
+                    }
+                  }
+                }
+              ],
+              "range": [
+                2148,
+                2201
+              ],
+              "loc": {
+                "start": {
+                  "line": 77,
+                  "column": 22
+                },
+                "end": {
+                  "line": 77,
+                  "column": 75
+                }
+              }
+            },
+            "range": [
+              2136,
+              2201
+            ],
+            "loc": {
+              "start": {
+                "line": 77,
+                "column": 10
+              },
+              "end": {
+                "line": 77,
+                "column": 75
+              }
+            }
+          }
+        ],
+        "kind": "const",
+        "range": [
+          2130,
+          2202
+        ],
+        "loc": {
+          "start": {
+            "line": 77,
+            "column": 4
+          },
+          "end": {
+            "line": 77,
+            "column": 76
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "VariableDeclaration",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": {
+        "start": {
+          "line": 78,
+          "column": 4
+        },
+        "end": {
+          "line": 78,
+          "column": 51
+        }
+      },
+      "astNode": {
+        "type": "VariableDeclaration",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "file",
+              "range": [
+                2213,
+                2217
+              ],
+              "loc": {
+                "start": {
+                  "line": 78,
+                  "column": 10
+                },
+                "end": {
+                  "line": 78,
+                  "column": 14
+                }
+              }
+            },
+            "init": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "computed": false,
+                "object": {
+                  "type": "Identifier",
+                  "name": "path",
+                  "range": [
+                    2220,
+                    2224
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 78,
+                      "column": 17
+                    },
+                    "end": {
+                      "line": 78,
+                      "column": 21
+                    }
+                  }
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "join",
+                  "range": [
+                    2225,
+                    2229
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 78,
+                      "column": 22
+                    },
+                    "end": {
+                      "line": 78,
+                      "column": 26
+                    }
+                  }
+                },
+                "range": [
+                  2220,
+                  2229
+                ],
+                "loc": {
+                  "start": {
+                    "line": 78,
+                    "column": 17
+                  },
+                  "end": {
+                    "line": 78,
+                    "column": 26
+                  }
+                }
+              },
+              "arguments": [
+                {
+                  "type": "Identifier",
+                  "name": "directory",
+                  "range": [
+                    2230,
+                    2239
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 78,
+                      "column": 27
+                    },
+                    "end": {
+                      "line": 78,
+                      "column": 36
+                    }
+                  }
+                },
+                {
+                  "type": "Literal",
+                  "value": "alpha.txt",
+                  "raw": "\"alpha.txt\"",
+                  "range": [
+                    2241,
+                    2252
+                  ],
+                  "loc": {
+                    "start": {
+                      "line": 78,
+                      "column": 38
+                    },
+                    "end": {
+                      "line": 78,
+                      "column": 49
+                    }
+                  }
+                }
+              ],
+              "range": [
+                2220,
+                2253
+              ],
+              "loc": {
+                "start": {
+                  "line": 78,
+                  "column": 17
+                },
+                "end": {
+                  "line": 78,
+                  "column": 50
+                }
+              }
+            },
+            "range": [
+              2213,
+              2253
+            ],
+            "loc": {
+              "start": {
+                "line": 78,
+                "column": 10
+              },
+              "end": {
+                "line": 78,
+                "column": 50
+              }
+            }
+          }
+        ],
+        "kind": "const",
+        "range": [
+          2207,
+          2254
+        ],
+        "loc": {
+          "start": {
+            "line": 78,
+            "column": 4
+          },
+          "end": {
+            "line": 78,
+            "column": 51
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "type": "CallExpression",
+      "callee": "writeFileSync",
+      "obj": "fs",
+      "params": [
+        {
+          "type": "Identifier",
+          "name": "file",
+          "range": [
+            2291,
+            2295
+          ],
+          "loc": {
+            "start": {
+              "line": 81,
+              "column": 25
+            },
+            "end": {
+              "line": 81,
+              "column": 29
+            }
+          }
+        },
+        {
+          "type": "Literal",
+          "value": "Node.js DFA testing\n",
+          "raw": "\"Node.js DFA testing\\n\"",
+          "range": [
+            2297,
+            2320
+          ],
+          "loc": {
+            "start": {
+              "line": 81,
+              "column": 31
+            },
+            "end": {
+              "line": 81,
+              "column": 54
+            }
+          }
+        },
+        {
+          "type": "Literal",
+          "value": "utf8",
+          "raw": "\"utf8\"",
+          "range": [
+            2322,
+            2328
+          ],
+          "loc": {
+            "start": {
+              "line": 81,
+              "column": 56
+            },
+            "end": {
+              "line": 81,
+              "column": 62
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 81,
+          "column": 8
+        },
+        "end": {
+          "line": 81,
+          "column": 63
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "fs",
+            "range": [
+              2274,
+              2276
+            ],
+            "loc": {
+              "start": {
+                "line": 81,
+                "column": 8
+              },
+              "end": {
+                "line": 81,
+                "column": 10
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "writeFileSync",
+            "range": [
+              2277,
+              2290
+            ],
+            "loc": {
+              "start": {
+                "line": 81,
+                "column": 11
+              },
+              "end": {
+                "line": 81,
+                "column": 24
+              }
+            }
+          },
+          "range": [
+            2274,
+            2290
+          ],
+          "loc": {
+            "start": {
+              "line": 81,
+              "column": 8
+            },
+            "end": {
+              "line": 81,
+              "column": 24
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "file",
+            "range": [
+              2291,
+              2295
+            ],
+            "loc": {
+              "start": {
+                "line": 81,
+                "column": 25
+              },
+              "end": {
+                "line": 81,
+                "column": 29
+              }
+            }
+          },
+          {
+            "type": "Literal",
+            "value": "Node.js DFA testing\n",
+            "raw": "\"Node.js DFA testing\\n\"",
+            "range": [
+              2297,
+              2320
+            ],
+            "loc": {
+              "start": {
+                "line": 81,
+                "column": 31
+              },
+              "end": {
+                "line": 81,
+                "column": 54
+              }
+            }
+          },
+          {
+            "type": "Literal",
+            "value": "utf8",
+            "raw": "\"utf8\"",
+            "range": [
+              2322,
+              2328
+            ],
+            "loc": {
+              "start": {
+                "line": 81,
+                "column": 56
+              },
+              "end": {
+                "line": 81,
+                "column": 62
+              }
+            }
+          }
+        ],
+        "range": [
+          2274,
+          2329
+        ],
+        "loc": {
+          "start": {
+            "line": 81,
+            "column": 8
+          },
+          "end": {
+            "line": 81,
+            "column": 63
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "type": "CallExpression",
+      "callee": "log",
+      "obj": "console",
+      "params": [
+        {
+          "type": "Literal",
+          "value": "File mode:",
+          "raw": "\"File mode:\"",
+          "range": [
+            2351,
+            2363
+          ],
+          "loc": {
+            "start": {
+              "line": 82,
+              "column": 20
+            },
+            "end": {
+              "line": 82,
+              "column": 32
+            }
+          }
+        },
+        {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "chooseOperation",
+            "range": [
+              2365,
+              2380
+            ],
+            "loc": {
+              "start": {
+                "line": 82,
+                "column": 34
+              },
+              "end": {
+                "line": 82,
+                "column": 49
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                2381,
+                2390
+              ],
+              "loc": {
+                "start": {
+                  "line": 82,
+                  "column": 50
+                },
+                "end": {
+                  "line": 82,
+                  "column": 59
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": "file",
+              "raw": "\"file\"",
+              "range": [
+                2392,
+                2398
+              ],
+              "loc": {
+                "start": {
+                  "line": 82,
+                  "column": 61
+                },
+                "end": {
+                  "line": 82,
+                  "column": 67
+                }
+              }
+            }
+          ],
+          "range": [
+            2365,
+            2399
+          ],
+          "loc": {
+            "start": {
+              "line": 82,
+              "column": 34
+            },
+            "end": {
+              "line": 82,
+              "column": 68
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 82,
+          "column": 8
+        },
+        "end": {
+          "line": 82,
+          "column": 69
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "console",
+            "range": [
+              2339,
+              2346
+            ],
+            "loc": {
+              "start": {
+                "line": 82,
+                "column": 8
+              },
+              "end": {
+                "line": 82,
+                "column": 15
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "log",
+            "range": [
+              2347,
+              2350
+            ],
+            "loc": {
+              "start": {
+                "line": 82,
+                "column": 16
+              },
+              "end": {
+                "line": 82,
+                "column": 19
+              }
+            }
+          },
+          "range": [
+            2339,
+            2350
+          ],
+          "loc": {
+            "start": {
+              "line": 82,
+              "column": 8
+            },
+            "end": {
+              "line": 82,
+              "column": 19
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": "File mode:",
+            "raw": "\"File mode:\"",
+            "range": [
+              2351,
+              2363
+            ],
+            "loc": {
+              "start": {
+                "line": 82,
+                "column": 20
+              },
+              "end": {
+                "line": 82,
+                "column": 32
+              }
+            }
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "chooseOperation",
+              "range": [
+                2365,
+                2380
+              ],
+              "loc": {
+                "start": {
+                  "line": 82,
+                  "column": 34
+                },
+                "end": {
+                  "line": 82,
+                  "column": 49
+                }
+              }
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "directory",
+                "range": [
+                  2381,
+                  2390
+                ],
+                "loc": {
+                  "start": {
+                    "line": 82,
+                    "column": 50
+                  },
+                  "end": {
+                    "line": 82,
+                    "column": 59
+                  }
+                }
+              },
+              {
+                "type": "Literal",
+                "value": "file",
+                "raw": "\"file\"",
+                "range": [
+                  2392,
+                  2398
+                ],
+                "loc": {
+                  "start": {
+                    "line": 82,
+                    "column": 61
+                  },
+                  "end": {
+                    "line": 82,
+                    "column": 67
+                  }
+                }
+              }
+            ],
+            "range": [
+              2365,
+              2399
+            ],
+            "loc": {
+              "start": {
+                "line": 82,
+                "column": 34
+              },
+              "end": {
+                "line": 82,
+                "column": 68
+              }
+            }
+          }
+        ],
+        "range": [
+          2339,
+          2400
+        ],
+        "loc": {
+          "start": {
+            "line": 82,
+            "column": 8
+          },
+          "end": {
+            "line": 82,
+            "column": 69
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "type": "CallExpression",
+      "callee": "log",
+      "obj": "console",
+      "params": [
+        {
+          "type": "Literal",
+          "value": "Directory mode:",
+          "raw": "\"Directory mode:\"",
+          "range": [
+            2422,
+            2439
+          ],
+          "loc": {
+            "start": {
+              "line": 83,
+              "column": 20
+            },
+            "end": {
+              "line": 83,
+              "column": 37
+            }
+          }
+        },
+        {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "chooseOperation",
+            "range": [
+              2441,
+              2456
+            ],
+            "loc": {
+              "start": {
+                "line": 83,
+                "column": 39
+              },
+              "end": {
+                "line": 83,
+                "column": 54
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                2457,
+                2466
+              ],
+              "loc": {
+                "start": {
+                  "line": 83,
+                  "column": 55
+                },
+                "end": {
+                  "line": 83,
+                  "column": 64
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": "directory",
+              "raw": "\"directory\"",
+              "range": [
+                2468,
+                2479
+              ],
+              "loc": {
+                "start": {
+                  "line": 83,
+                  "column": 66
+                },
+                "end": {
+                  "line": 83,
+                  "column": 77
+                }
+              }
+            }
+          ],
+          "range": [
+            2441,
+            2480
+          ],
+          "loc": {
+            "start": {
+              "line": 83,
+              "column": 39
+            },
+            "end": {
+              "line": 83,
+              "column": 78
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 83,
+          "column": 8
+        },
+        "end": {
+          "line": 83,
+          "column": 79
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "console",
+            "range": [
+              2410,
+              2417
+            ],
+            "loc": {
+              "start": {
+                "line": 83,
+                "column": 8
+              },
+              "end": {
+                "line": 83,
+                "column": 15
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "log",
+            "range": [
+              2418,
+              2421
+            ],
+            "loc": {
+              "start": {
+                "line": 83,
+                "column": 16
+              },
+              "end": {
+                "line": 83,
+                "column": 19
+              }
+            }
+          },
+          "range": [
+            2410,
+            2421
+          ],
+          "loc": {
+            "start": {
+              "line": 83,
+              "column": 8
+            },
+            "end": {
+              "line": 83,
+              "column": 19
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": "Directory mode:",
+            "raw": "\"Directory mode:\"",
+            "range": [
+              2422,
+              2439
+            ],
+            "loc": {
+              "start": {
+                "line": 83,
+                "column": 20
+              },
+              "end": {
+                "line": 83,
+                "column": 37
+              }
+            }
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "chooseOperation",
+              "range": [
+                2441,
+                2456
+              ],
+              "loc": {
+                "start": {
+                  "line": 83,
+                  "column": 39
+                },
+                "end": {
+                  "line": 83,
+                  "column": 54
+                }
+              }
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "directory",
+                "range": [
+                  2457,
+                  2466
+                ],
+                "loc": {
+                  "start": {
+                    "line": 83,
+                    "column": 55
+                  },
+                  "end": {
+                    "line": 83,
+                    "column": 64
+                  }
+                }
+              },
+              {
+                "type": "Literal",
+                "value": "directory",
+                "raw": "\"directory\"",
+                "range": [
+                  2468,
+                  2479
+                ],
+                "loc": {
+                  "start": {
+                    "line": 83,
+                    "column": 66
+                  },
+                  "end": {
+                    "line": 83,
+                    "column": 77
+                  }
+                }
+              }
+            ],
+            "range": [
+              2441,
+              2480
+            ],
+            "loc": {
+              "start": {
+                "line": 83,
+                "column": 39
+              },
+              "end": {
+                "line": 83,
+                "column": 78
+              }
+            }
+          }
+        ],
+        "range": [
+          2410,
+          2481
+        ],
+        "loc": {
+          "start": {
+            "line": 83,
+            "column": 8
+          },
+          "end": {
+            "line": 83,
+            "column": 79
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "type": "CallExpression",
+      "callee": "log",
+      "obj": "console",
+      "params": [
+        {
+          "type": "Literal",
+          "value": "Fallback mode:",
+          "raw": "\"Fallback mode:\"",
+          "range": [
+            2503,
+            2519
+          ],
+          "loc": {
+            "start": {
+              "line": 84,
+              "column": 20
+            },
+            "end": {
+              "line": 84,
+              "column": 36
+            }
+          }
+        },
+        {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "chooseOperation",
+            "range": [
+              2521,
+              2536
+            ],
+            "loc": {
+              "start": {
+                "line": 84,
+                "column": 38
+              },
+              "end": {
+                "line": 84,
+                "column": 53
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                2537,
+                2546
+              ],
+              "loc": {
+                "start": {
+                  "line": 84,
+                  "column": 54
+                },
+                "end": {
+                  "line": 84,
+                  "column": 63
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": "other",
+              "raw": "\"other\"",
+              "range": [
+                2548,
+                2555
+              ],
+              "loc": {
+                "start": {
+                  "line": 84,
+                  "column": 65
+                },
+                "end": {
+                  "line": 84,
+                  "column": 72
+                }
+              }
+            }
+          ],
+          "range": [
+            2521,
+            2556
+          ],
+          "loc": {
+            "start": {
+              "line": 84,
+              "column": 38
+            },
+            "end": {
+              "line": 84,
+              "column": 73
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 84,
+          "column": 8
+        },
+        "end": {
+          "line": 84,
+          "column": 74
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "console",
+            "range": [
+              2491,
+              2498
+            ],
+            "loc": {
+              "start": {
+                "line": 84,
+                "column": 8
+              },
+              "end": {
+                "line": 84,
+                "column": 15
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "log",
+            "range": [
+              2499,
+              2502
+            ],
+            "loc": {
+              "start": {
+                "line": 84,
+                "column": 16
+              },
+              "end": {
+                "line": 84,
+                "column": 19
+              }
+            }
+          },
+          "range": [
+            2491,
+            2502
+          ],
+          "loc": {
+            "start": {
+              "line": 84,
+              "column": 8
+            },
+            "end": {
+              "line": 84,
+              "column": 19
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": "Fallback mode:",
+            "raw": "\"Fallback mode:\"",
+            "range": [
+              2503,
+              2519
+            ],
+            "loc": {
+              "start": {
+                "line": 84,
+                "column": 20
+              },
+              "end": {
+                "line": 84,
+                "column": 36
+              }
+            }
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "chooseOperation",
+              "range": [
+                2521,
+                2536
+              ],
+              "loc": {
+                "start": {
+                  "line": 84,
+                  "column": 38
+                },
+                "end": {
+                  "line": 84,
+                  "column": 53
+                }
+              }
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "directory",
+                "range": [
+                  2537,
+                  2546
+                ],
+                "loc": {
+                  "start": {
+                    "line": 84,
+                    "column": 54
+                  },
+                  "end": {
+                    "line": 84,
+                    "column": 63
+                  }
+                }
+              },
+              {
+                "type": "Literal",
+                "value": "other",
+                "raw": "\"other\"",
+                "range": [
+                  2548,
+                  2555
+                ],
+                "loc": {
+                  "start": {
+                    "line": 84,
+                    "column": 65
+                  },
+                  "end": {
+                    "line": 84,
+                    "column": 72
+                  }
+                }
+              }
+            ],
+            "range": [
+              2521,
+              2556
+            ],
+            "loc": {
+              "start": {
+                "line": 84,
+                "column": 38
+              },
+              "end": {
+                "line": 84,
+                "column": 73
+              }
+            }
+          }
+        ],
+        "range": [
+          2491,
+          2557
+        ],
+        "loc": {
+          "start": {
+            "line": 84,
+            "column": 8
+          },
+          "end": {
+            "line": 84,
+            "column": 74
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "type": "CallExpression",
+      "callee": "asyncProbe",
+      "obj": null,
+      "params": [
+        {
+          "type": "Literal",
+          "value": ".",
+          "raw": "\".\"",
+          "range": [
+            2578,
+            2581
+          ],
+          "loc": {
+            "start": {
+              "line": 85,
+              "column": 19
+            },
+            "end": {
+              "line": 85,
+              "column": 22
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 85,
+          "column": 8
+        },
+        "end": {
+          "line": 85,
+          "column": 23
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "asyncProbe",
+          "range": [
+            2567,
+            2577
+          ],
+          "loc": {
+            "start": {
+              "line": 85,
+              "column": 8
+            },
+            "end": {
+              "line": 85,
+              "column": 18
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": ".",
+            "raw": "\".\"",
+            "range": [
+              2578,
+              2581
+            ],
+            "loc": {
+              "start": {
+                "line": 85,
+                "column": 19
+              },
+              "end": {
+                "line": 85,
+                "column": 22
+              }
+            }
+          }
+        ],
+        "range": [
+          2567,
+          2582
+        ],
+        "loc": {
+          "start": {
+            "line": 85,
+            "column": 8
+          },
+          "end": {
+            "line": 85,
+            "column": 23
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "type": "CallExpression",
+      "callee": "unlinkSync",
+      "obj": "fs",
+      "params": [
+        {
+          "type": "Identifier",
+          "name": "file",
+          "range": [
+            2746,
+            2750
+          ],
+          "loc": {
+            "start": {
+              "line": 89,
+              "column": 22
+            },
+            "end": {
+              "line": 89,
+              "column": 26
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 89,
+          "column": 8
+        },
+        "end": {
+          "line": 89,
+          "column": 27
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "fs",
+            "range": [
+              2732,
+              2734
+            ],
+            "loc": {
+              "start": {
+                "line": 89,
+                "column": 8
+              },
+              "end": {
+                "line": 89,
+                "column": 10
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "unlinkSync",
+            "range": [
+              2735,
+              2745
+            ],
+            "loc": {
+              "start": {
+                "line": 89,
+                "column": 11
+              },
+              "end": {
+                "line": 89,
+                "column": 21
+              }
+            }
+          },
+          "range": [
+            2732,
+            2745
+          ],
+          "loc": {
+            "start": {
+              "line": 89,
+              "column": 8
+            },
+            "end": {
+              "line": 89,
+              "column": 21
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "file",
+            "range": [
+              2746,
+              2750
+            ],
+            "loc": {
+              "start": {
+                "line": 89,
+                "column": 22
+              },
+              "end": {
+                "line": 89,
+                "column": 26
+              }
+            }
+          }
+        ],
+        "range": [
+          2732,
+          2751
+        ],
+        "loc": {
+          "start": {
+            "line": 89,
+            "column": 8
+          },
+          "end": {
+            "line": 89,
+            "column": 27
+          }
+        }
+      }
+    },
+    {
+      "id": 9,
+      "type": "CallExpression",
+      "callee": "rmdirSync",
+      "obj": "fs",
+      "params": [
+        {
+          "type": "Identifier",
+          "name": "directory",
+          "range": [
+            2774,
+            2783
+          ],
+          "loc": {
+            "start": {
+              "line": 90,
+              "column": 21
+            },
+            "end": {
+              "line": 90,
+              "column": 30
+            }
+          }
+        }
+      ],
+      "loc": {
+        "start": {
+          "line": 90,
+          "column": 8
+        },
+        "end": {
+          "line": 90,
+          "column": 31
+        }
+      },
+      "astNode": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "object": {
+            "type": "Identifier",
+            "name": "fs",
+            "range": [
+              2761,
+              2763
+            ],
+            "loc": {
+              "start": {
+                "line": 90,
+                "column": 8
+              },
+              "end": {
+                "line": 90,
+                "column": 10
+              }
+            }
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "rmdirSync",
+            "range": [
+              2764,
+              2773
+            ],
+            "loc": {
+              "start": {
+                "line": 90,
+                "column": 11
+              },
+              "end": {
+                "line": 90,
+                "column": 20
+              }
+            }
+          },
+          "range": [
+            2761,
+            2773
+          ],
+          "loc": {
+            "start": {
+              "line": 90,
+              "column": 8
+            },
+            "end": {
+              "line": 90,
+              "column": 20
+            }
+          }
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "directory",
+            "range": [
+              2774,
+              2783
+            ],
+            "loc": {
+              "start": {
+                "line": 90,
+                "column": 21
+              },
+              "end": {
+                "line": 90,
+                "column": 30
+              }
+            }
+          }
+        ],
+        "range": [
+          2761,
+          2784
+        ],
+        "loc": {
+          "start": {
+            "line": 90,
+            "column": 8
+          },
+          "end": {
+            "line": 90,
+            "column": 31
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "type": "exit",
+      "callee": null,
+      "obj": null,
+      "params": null,
+      "loc": null,
+      "astNode": null
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "type": "normal"
+    },
+    {
+      "source": 1,
+      "target": 10,
+      "type": "exception"
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "type": "normal"
+    },
+    {
+      "source": 2,
+      "target": 10,
+      "type": "exception"
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "type": "normal"
+    },
+    {
+      "source": 3,
+      "target": 8,
+      "type": "exception"
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "type": "normal"
+    },
+    {
+      "source": 4,
+      "target": 8,
+      "type": "exception"
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "type": "normal"
+    },
+    {
+      "source": 5,
+      "target": 8,
+      "type": "exception"
+    },
+    {
+      "source": 5,
+      "target": 6,
+      "type": "normal"
+    },
+    {
+      "source": 6,
+      "target": 8,
+      "type": "exception"
+    },
+    {
+      "source": 6,
+      "target": 7,
+      "type": "normal"
+    },
+    {
+      "source": 7,
+      "target": 8,
+      "type": "normal"
+    },
+    {
+      "source": 8,
+      "target": 10,
+      "type": "exception"
+    },
+    {
+      "source": 8,
+      "target": 9,
+      "type": "normal"
+    },
+    {
+      "source": 9,
+      "target": 10,
+      "type": "normal"
+    }
+  ]
+}

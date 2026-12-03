@@ -17,7 +17,8 @@ const graph = {
         id: i,
         type: node.type ?? node.astNode?.type,
         callee: node.astNode?.callee ?? "None",
-        location: node.astNode?.loc ?? null
+        location: node.astNode?.loc ?? null,
+        astNode: node.astNode ?? null
     })),
 
     edges: nodes.flatMap((node) =>
@@ -55,6 +56,7 @@ ast_nodes.forEach((node) => {
                 obj: node.astNode?.callee?.object?.name ?? null, //its object
                 params: node.astNode?.arguments ?? null, //arguments passed
                 loc: (node.type === "entry" || node.type === "exit") ? null : node.astNode?.loc ?? null, //location in file
+                astNode: node.astNode ?? null
             })),
             edges: nodes_fun.flatMap((node) => //iterate through each node
                 node.next.map((successor) => ({ //iterate through each nodes successors

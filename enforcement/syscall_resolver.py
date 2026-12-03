@@ -2,6 +2,9 @@ import argparse
 import copy
 import json
 from pathlib import Path
+from typing import Any
+from .syscall_free_apis import is_syscall_free
+from .state_classifier import classify_state
 
 class MappingError(ValueError):
     pass
@@ -44,6 +47,12 @@ def resolve_api(candidate, api_to_native, native_to_syscalls):
         "syscalls": [],
         "mapping_status": "unresolved"
     }
+
+    if is_syscall_free(candidate):
+        result["syscalls"] = []
+        result["mapping_status"] = "resolved"
+        result["reason"] = "verified_syscall_free"
+        return result
 
     # Locate the API in mapping-2.json
     if api_key is None or api_key not in api_to_native:
@@ -108,21 +117,30 @@ def resolve_api(candidate, api_to_native, native_to_syscalls):
 
     if missing and found:
         result["mapping_status"] = "partial"
-    elif missing: 
+    elif missing:
         result["mapping_status"] = "unresolved"
-    else: 
+    else:
         result["mapping_status"] = "resolved"
 
-    return result 
+    return result
 
-def annotate_dfa(dfa, api_to_native, native_to_syscalls):
-    """
-    Add syscall mapping information to every DFA state.
 
-    Does not modify the original DFA object.
+def annotate_dfa(
+    dfa: dict[str, Any],
+    api_to_native: dict[str, Any],
+    native_to_syscalls: dict[str, Any],
+) -> dict[str, Any]:
     """
+    Resolve every API candidate in every DFA state.
+
+    Produces one unioned syscall set per state while preserving
+    the resolution result for each individual API.
+
+    This is offline mapping evidence, not an enforceable policy.
+    """
+    import copy
+
     output = copy.deepcopy(dfa)
-
     states = output.get("states")
 
     if not isinstance(states, dict):
@@ -136,56 +154,116 @@ def annotate_dfa(dfa, api_to_native, native_to_syscalls):
     }
 
     for state_id, state in states.items():
-
         if not isinstance(state, dict):
-            raise MappingError(f"Invalid state: {state_id}")
+            raise MappingError(
+                f"State {state_id} must be an object"
+            )
 
-        candidate = state.get("api_candidate")
+        apis = state.get("apis")
 
-        # No API candidate was extracted from this node.
-        # This does NOT prove that no syscalls are required.
-        if not isinstance(candidate, str) or not candidate.strip():
-            state["mapping_status"] = "no_candidate"
-            state["allowed_syscalls"] = None
-            state["api_resolution"] = None
+        if (
+            not isinstance(apis, list)
+            or not all(isinstance(a, str) for a in apis)
+        ):
+            raise MappingError(
+                f"State {state_id} must contain an apis array"
+            )
 
-            summary["no_candidate"] += 1
-            continue
+        # Deduplicate candidates without changing their order.
+        apis = list(dict.fromkeys(apis))
+        state["apis"] = apis
 
-        # Resolve the API candidate.
-        resolution = resolve_api(
-            candidate,
-            api_to_native,
-            native_to_syscalls
-        )
+        api_resolutions = {}
+        mapped_syscalls = set()
+        statuses = []
 
-        state["api_resolution"] = resolution
-        state["mapping_status"] = resolution["mapping_status"]
+        # Resolve every API independently.
+        for api in apis:
+            resolution = resolve_api(
+                api,
+                api_to_native,
+                native_to_syscalls
+            )
 
-        # Incomplete mappings cannot be used as complete allowlists.
-        if resolution["mapping_status"] == "resolved":
-            state["allowed_syscalls"] = resolution["syscalls"]
+            api_resolutions[api] = resolution
+
+            mapped_syscalls.update(
+                resolution["syscalls"]
+            )
+
+            statuses.append(
+                resolution["mapping_status"]
+            )
+
+        state["api_resolutions"] = api_resolutions
+        state["mapped_syscalls"] = sorted(mapped_syscalls)
+
+        # A state with no detected calls does not necessarily
+        # have an empty system-call requirement.
+        if not apis:
+            status = "no_candidate"
+
+        elif all(s == "resolved" for s in statuses):
+            status = "resolved"
+
+        elif any(
+            s in {"resolved", "partial"}
+            for s in statuses
+        ):
+            status = "partial"
+
+        else:
+            status = "unresolved"
+
+        # Legacy CFGs may omit additional calls.
+        # Don't claim complete mapping from partial extraction.
+        if (
+            status == "resolved"
+            and state.get("api_extraction_status")
+                != "ast_scanned"
+        ):
+            status = "partial"
+
+        state["mapping_status"] = status
+
+        # A complete mapping of recognized calls produces
+        # a provisional candidate allowlist.
+        #
+        # An incomplete mapping must NOT silently produce
+        # a restrictive policy that could break legitimate work.
+        if status == "resolved":
+            state["allowed_syscalls"] = sorted(
+                mapped_syscalls
+            )
         else:
             state["allowed_syscalls"] = None
 
-        summary[resolution["mapping_status"]] += 1
+        # Classify the state after resolving its API mappings.
+        classification = classify_state(state)
+
+        state.update(classification)
+
+        summary[status] += 1
 
     metadata = output.setdefault("metadata", {})
 
     if not isinstance(metadata, dict):
-        raise MappingError("DFA metadata must be an object")
+        raise MappingError("metadata must be an object")
 
     metadata["mapping_summary"] = summary
     metadata["syscall_policy_status"] = "mapping_evidence_only"
     metadata["enforcement_ready"] = False
+
     metadata["limitations"] = [
-        "API identities have not been verified against imports",
-        "Only one API candidate is currently extracted per CFG node",
-        "Runtime and asynchronous syscalls are not fully modeled",
-        "Syscall mappings have not been validated as complete policies"
+        "API identities are syntactic and not yet verified",
+        "Mapping data has not been proven complete",
+        "Some runtime syscalls may occur outside mapped API calls",
+        "Async callbacks and worker-pool execution are not modeled",
+        "State transitions are not yet linked to runtime instrumentation"
     ]
 
     return output
+
 
 def main():
     root = Path(__file__).resolve().parents[1]

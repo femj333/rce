@@ -1,0 +1,1665 @@
+{
+  "schema_version": 1,
+  "name": "main",
+  "initial_state": "q0",
+  "states": {
+    "q0": {
+      "cfg_node_id": 0,
+      "node_type": "entry",
+      "location": null,
+      "callee": null,
+      "object": null,
+      "parameters": null,
+      "apis": [],
+      "api_extraction_status": "structural",
+      "api_resolutions": {},
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "no_candidate",
+      "terminal": false,
+      "state_class": "structural",
+      "classification_confidence": "structural",
+      "requires_baseline": true
+    },
+    "q1": {
+      "cfg_node_id": 1,
+      "node_type": "VariableDeclaration",
+      "location": {
+        "start": {
+          "line": 77,
+          "column": 4
+        },
+        "end": {
+          "line": 77,
+          "column": 76
+        }
+      },
+      "callee": null,
+      "object": null,
+      "parameters": null,
+      "apis": [
+        "fs.mkdtempSync",
+        "path.join",
+        "os.tmpdir"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "fs.mkdtempSync": {
+          "candidate": "fs.mkdtempSync",
+          "mapping_key": "mkdtempSync@fs",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {
+            "mkdtemp@fs": [
+              "bind",
+              "brk",
+              "clock_getres",
+              "clock_gettime",
+              "close",
+              "connect",
+              "epoll_ctl",
+              "epoll_pwait",
+              "epoll_wait",
+              "exit",
+              "exit_group",
+              "fcntl",
+              "fstat",
+              "futex",
+              "getpeername",
+              "getpid",
+              "getsockname",
+              "getsockopt",
+              "gettimeofday",
+              "getuid",
+              "inotify_rm_watch",
+              "ioctl",
+              "kill",
+              "lseek",
+              "lstat",
+              "madvise",
+              "mkdir",
+              "mmap",
+              "mprotect",
+              "mremap",
+              "munmap",
+              "newfstatat",
+              "open",
+              "poll",
+              "pwrite64",
+              "pwritev",
+              "read",
+              "readv",
+              "recvfrom",
+              "recvmmsg",
+              "recvmsg",
+              "rt_sigaction",
+              "rt_sigprocmask",
+              "rt_sigqueueinfo",
+              "sched_yield",
+              "sendmmsg",
+              "sendmsg",
+              "sendto",
+              "set_robust_list",
+              "setsockopt",
+              "shutdown",
+              "socket",
+              "stat",
+              "statx",
+              "tkill",
+              "uname",
+              "unlink",
+              "write",
+              "writev"
+            ]
+          },
+          "missing_native_mappings": [],
+          "syscalls": [
+            "bind",
+            "brk",
+            "clock_getres",
+            "clock_gettime",
+            "close",
+            "connect",
+            "epoll_ctl",
+            "epoll_pwait",
+            "epoll_wait",
+            "exit",
+            "exit_group",
+            "fcntl",
+            "fstat",
+            "futex",
+            "getpeername",
+            "getpid",
+            "getsockname",
+            "getsockopt",
+            "gettimeofday",
+            "getuid",
+            "inotify_rm_watch",
+            "ioctl",
+            "kill",
+            "lseek",
+            "lstat",
+            "madvise",
+            "mkdir",
+            "mmap",
+            "mprotect",
+            "mremap",
+            "munmap",
+            "newfstatat",
+            "open",
+            "poll",
+            "pwrite64",
+            "pwritev",
+            "read",
+            "readv",
+            "recvfrom",
+            "recvmmsg",
+            "recvmsg",
+            "rt_sigaction",
+            "rt_sigprocmask",
+            "rt_sigqueueinfo",
+            "sched_yield",
+            "sendmmsg",
+            "sendmsg",
+            "sendto",
+            "set_robust_list",
+            "setsockopt",
+            "shutdown",
+            "socket",
+            "stat",
+            "statx",
+            "tkill",
+            "uname",
+            "unlink",
+            "write",
+            "writev"
+          ],
+          "mapping_status": "resolved"
+        },
+        "path.join": {
+          "candidate": "path.join",
+          "mapping_key": "join@path",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "resolved",
+          "reason": "verified_syscall_free"
+        },
+        "os.tmpdir": {
+          "candidate": "os.tmpdir",
+          "mapping_key": "tmpdir@os",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        }
+      },
+      "mapped_syscalls": [
+        "bind",
+        "brk",
+        "clock_getres",
+        "clock_gettime",
+        "close",
+        "connect",
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "fcntl",
+        "fstat",
+        "futex",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "getsockopt",
+        "gettimeofday",
+        "getuid",
+        "inotify_rm_watch",
+        "ioctl",
+        "kill",
+        "lseek",
+        "lstat",
+        "madvise",
+        "mkdir",
+        "mmap",
+        "mprotect",
+        "mremap",
+        "munmap",
+        "newfstatat",
+        "open",
+        "poll",
+        "pwrite64",
+        "pwritev",
+        "read",
+        "readv",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigqueueinfo",
+        "sched_yield",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "shutdown",
+        "socket",
+        "stat",
+        "statx",
+        "tkill",
+        "uname",
+        "unlink",
+        "write",
+        "writev"
+      ],
+      "allowed_syscalls": null,
+      "mapping_status": "partial",
+      "terminal": false,
+      "state_class": "unresolved",
+      "classification_confidence": "incomplete_mapping",
+      "requires_baseline": true
+    },
+    "q2": {
+      "cfg_node_id": 2,
+      "node_type": "VariableDeclaration",
+      "location": {
+        "start": {
+          "line": 78,
+          "column": 4
+        },
+        "end": {
+          "line": 78,
+          "column": 51
+        }
+      },
+      "callee": null,
+      "object": null,
+      "parameters": null,
+      "apis": [
+        "path.join"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "path.join": {
+          "candidate": "path.join",
+          "mapping_key": "join@path",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "resolved",
+          "reason": "verified_syscall_free"
+        }
+      },
+      "mapped_syscalls": [],
+      "allowed_syscalls": [],
+      "mapping_status": "resolved",
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
+    },
+    "q3": {
+      "cfg_node_id": 3,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 81,
+          "column": 8
+        },
+        "end": {
+          "line": 81,
+          "column": 63
+        }
+      },
+      "callee": "writeFileSync",
+      "object": "fs",
+      "parameters": [
+        {
+          "type": "Identifier",
+          "name": "file",
+          "range": [
+            2291,
+            2295
+          ],
+          "loc": {
+            "start": {
+              "line": 81,
+              "column": 25
+            },
+            "end": {
+              "line": 81,
+              "column": 29
+            }
+          }
+        },
+        {
+          "type": "Literal",
+          "value": "Node.js DFA testing\n",
+          "raw": "\"Node.js DFA testing\\n\"",
+          "range": [
+            2297,
+            2320
+          ],
+          "loc": {
+            "start": {
+              "line": 81,
+              "column": 31
+            },
+            "end": {
+              "line": 81,
+              "column": 54
+            }
+          }
+        },
+        {
+          "type": "Literal",
+          "value": "utf8",
+          "raw": "\"utf8\"",
+          "range": [
+            2322,
+            2328
+          ],
+          "loc": {
+            "start": {
+              "line": 81,
+              "column": 56
+            },
+            "end": {
+              "line": 81,
+              "column": 62
+            }
+          }
+        }
+      ],
+      "apis": [
+        "fs.writeFileSync"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "fs.writeFileSync": {
+          "candidate": "fs.writeFileSync",
+          "mapping_key": "writeFileSync@fs",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        }
+      },
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "unresolved",
+      "terminal": false,
+      "state_class": "unresolved",
+      "classification_confidence": "incomplete_mapping",
+      "requires_baseline": true
+    },
+    "q4": {
+      "cfg_node_id": 4,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 82,
+          "column": 8
+        },
+        "end": {
+          "line": 82,
+          "column": 69
+        }
+      },
+      "callee": "log",
+      "object": "console",
+      "parameters": [
+        {
+          "type": "Literal",
+          "value": "File mode:",
+          "raw": "\"File mode:\"",
+          "range": [
+            2351,
+            2363
+          ],
+          "loc": {
+            "start": {
+              "line": 82,
+              "column": 20
+            },
+            "end": {
+              "line": 82,
+              "column": 32
+            }
+          }
+        },
+        {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "chooseOperation",
+            "range": [
+              2365,
+              2380
+            ],
+            "loc": {
+              "start": {
+                "line": 82,
+                "column": 34
+              },
+              "end": {
+                "line": 82,
+                "column": 49
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                2381,
+                2390
+              ],
+              "loc": {
+                "start": {
+                  "line": 82,
+                  "column": 50
+                },
+                "end": {
+                  "line": 82,
+                  "column": 59
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": "file",
+              "raw": "\"file\"",
+              "range": [
+                2392,
+                2398
+              ],
+              "loc": {
+                "start": {
+                  "line": 82,
+                  "column": 61
+                },
+                "end": {
+                  "line": 82,
+                  "column": 67
+                }
+              }
+            }
+          ],
+          "range": [
+            2365,
+            2399
+          ],
+          "loc": {
+            "start": {
+              "line": 82,
+              "column": 34
+            },
+            "end": {
+              "line": 82,
+              "column": 68
+            }
+          }
+        }
+      ],
+      "apis": [
+        "console.log",
+        "chooseOperation"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "console.log": {
+          "candidate": "console.log",
+          "mapping_key": "log@console",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        },
+        "chooseOperation": {
+          "candidate": "chooseOperation",
+          "mapping_key": null,
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        }
+      },
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "unresolved",
+      "terminal": false,
+      "state_class": "unresolved",
+      "classification_confidence": "incomplete_mapping",
+      "requires_baseline": true
+    },
+    "q5": {
+      "cfg_node_id": 5,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 83,
+          "column": 8
+        },
+        "end": {
+          "line": 83,
+          "column": 79
+        }
+      },
+      "callee": "log",
+      "object": "console",
+      "parameters": [
+        {
+          "type": "Literal",
+          "value": "Directory mode:",
+          "raw": "\"Directory mode:\"",
+          "range": [
+            2422,
+            2439
+          ],
+          "loc": {
+            "start": {
+              "line": 83,
+              "column": 20
+            },
+            "end": {
+              "line": 83,
+              "column": 37
+            }
+          }
+        },
+        {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "chooseOperation",
+            "range": [
+              2441,
+              2456
+            ],
+            "loc": {
+              "start": {
+                "line": 83,
+                "column": 39
+              },
+              "end": {
+                "line": 83,
+                "column": 54
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                2457,
+                2466
+              ],
+              "loc": {
+                "start": {
+                  "line": 83,
+                  "column": 55
+                },
+                "end": {
+                  "line": 83,
+                  "column": 64
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": "directory",
+              "raw": "\"directory\"",
+              "range": [
+                2468,
+                2479
+              ],
+              "loc": {
+                "start": {
+                  "line": 83,
+                  "column": 66
+                },
+                "end": {
+                  "line": 83,
+                  "column": 77
+                }
+              }
+            }
+          ],
+          "range": [
+            2441,
+            2480
+          ],
+          "loc": {
+            "start": {
+              "line": 83,
+              "column": 39
+            },
+            "end": {
+              "line": 83,
+              "column": 78
+            }
+          }
+        }
+      ],
+      "apis": [
+        "console.log",
+        "chooseOperation"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "console.log": {
+          "candidate": "console.log",
+          "mapping_key": "log@console",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        },
+        "chooseOperation": {
+          "candidate": "chooseOperation",
+          "mapping_key": null,
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        }
+      },
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "unresolved",
+      "terminal": false,
+      "state_class": "unresolved",
+      "classification_confidence": "incomplete_mapping",
+      "requires_baseline": true
+    },
+    "q6": {
+      "cfg_node_id": 6,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 84,
+          "column": 8
+        },
+        "end": {
+          "line": 84,
+          "column": 74
+        }
+      },
+      "callee": "log",
+      "object": "console",
+      "parameters": [
+        {
+          "type": "Literal",
+          "value": "Fallback mode:",
+          "raw": "\"Fallback mode:\"",
+          "range": [
+            2503,
+            2519
+          ],
+          "loc": {
+            "start": {
+              "line": 84,
+              "column": 20
+            },
+            "end": {
+              "line": 84,
+              "column": 36
+            }
+          }
+        },
+        {
+          "type": "CallExpression",
+          "callee": {
+            "type": "Identifier",
+            "name": "chooseOperation",
+            "range": [
+              2521,
+              2536
+            ],
+            "loc": {
+              "start": {
+                "line": 84,
+                "column": 38
+              },
+              "end": {
+                "line": 84,
+                "column": 53
+              }
+            }
+          },
+          "arguments": [
+            {
+              "type": "Identifier",
+              "name": "directory",
+              "range": [
+                2537,
+                2546
+              ],
+              "loc": {
+                "start": {
+                  "line": 84,
+                  "column": 54
+                },
+                "end": {
+                  "line": 84,
+                  "column": 63
+                }
+              }
+            },
+            {
+              "type": "Literal",
+              "value": "other",
+              "raw": "\"other\"",
+              "range": [
+                2548,
+                2555
+              ],
+              "loc": {
+                "start": {
+                  "line": 84,
+                  "column": 65
+                },
+                "end": {
+                  "line": 84,
+                  "column": 72
+                }
+              }
+            }
+          ],
+          "range": [
+            2521,
+            2556
+          ],
+          "loc": {
+            "start": {
+              "line": 84,
+              "column": 38
+            },
+            "end": {
+              "line": 84,
+              "column": 73
+            }
+          }
+        }
+      ],
+      "apis": [
+        "console.log",
+        "chooseOperation"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "console.log": {
+          "candidate": "console.log",
+          "mapping_key": "log@console",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        },
+        "chooseOperation": {
+          "candidate": "chooseOperation",
+          "mapping_key": null,
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        }
+      },
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "unresolved",
+      "terminal": false,
+      "state_class": "unresolved",
+      "classification_confidence": "incomplete_mapping",
+      "requires_baseline": true
+    },
+    "q7": {
+      "cfg_node_id": 7,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 85,
+          "column": 8
+        },
+        "end": {
+          "line": 85,
+          "column": 23
+        }
+      },
+      "callee": "asyncProbe",
+      "object": null,
+      "parameters": [
+        {
+          "type": "Literal",
+          "value": ".",
+          "raw": "\".\"",
+          "range": [
+            2578,
+            2581
+          ],
+          "loc": {
+            "start": {
+              "line": 85,
+              "column": 19
+            },
+            "end": {
+              "line": 85,
+              "column": 22
+            }
+          }
+        }
+      ],
+      "apis": [
+        "asyncProbe"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "asyncProbe": {
+          "candidate": "asyncProbe",
+          "mapping_key": null,
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {},
+          "missing_native_mappings": [],
+          "syscalls": [],
+          "mapping_status": "unresolved",
+          "reason": "API absent or unsupported expression"
+        }
+      },
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "unresolved",
+      "terminal": false,
+      "state_class": "unresolved",
+      "classification_confidence": "incomplete_mapping",
+      "requires_baseline": true
+    },
+    "q8": {
+      "cfg_node_id": 8,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 89,
+          "column": 8
+        },
+        "end": {
+          "line": 89,
+          "column": 27
+        }
+      },
+      "callee": "unlinkSync",
+      "object": "fs",
+      "parameters": [
+        {
+          "type": "Identifier",
+          "name": "file",
+          "range": [
+            2746,
+            2750
+          ],
+          "loc": {
+            "start": {
+              "line": 89,
+              "column": 22
+            },
+            "end": {
+              "line": 89,
+              "column": 26
+            }
+          }
+        }
+      ],
+      "apis": [
+        "fs.unlinkSync"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "fs.unlinkSync": {
+          "candidate": "fs.unlinkSync",
+          "mapping_key": "unlinkSync@fs",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {
+            "unlink@fs": [
+              "bind",
+              "brk",
+              "clock_getres",
+              "clock_gettime",
+              "close",
+              "connect",
+              "epoll_ctl",
+              "epoll_pwait",
+              "epoll_wait",
+              "exit",
+              "exit_group",
+              "fcntl",
+              "fstat",
+              "futex",
+              "getpeername",
+              "getpid",
+              "getsockname",
+              "getsockopt",
+              "gettimeofday",
+              "getuid",
+              "inotify_rm_watch",
+              "ioctl",
+              "kill",
+              "lseek",
+              "lstat",
+              "madvise",
+              "mkdir",
+              "mmap",
+              "mprotect",
+              "mremap",
+              "munmap",
+              "newfstatat",
+              "open",
+              "poll",
+              "pwrite64",
+              "pwritev",
+              "read",
+              "readv",
+              "recvfrom",
+              "recvmmsg",
+              "recvmsg",
+              "rt_sigaction",
+              "rt_sigprocmask",
+              "rt_sigqueueinfo",
+              "sched_yield",
+              "sendmmsg",
+              "sendmsg",
+              "sendto",
+              "set_robust_list",
+              "setsockopt",
+              "shutdown",
+              "socket",
+              "stat",
+              "statx",
+              "tkill",
+              "uname",
+              "unlink",
+              "write",
+              "writev"
+            ]
+          },
+          "missing_native_mappings": [],
+          "syscalls": [
+            "bind",
+            "brk",
+            "clock_getres",
+            "clock_gettime",
+            "close",
+            "connect",
+            "epoll_ctl",
+            "epoll_pwait",
+            "epoll_wait",
+            "exit",
+            "exit_group",
+            "fcntl",
+            "fstat",
+            "futex",
+            "getpeername",
+            "getpid",
+            "getsockname",
+            "getsockopt",
+            "gettimeofday",
+            "getuid",
+            "inotify_rm_watch",
+            "ioctl",
+            "kill",
+            "lseek",
+            "lstat",
+            "madvise",
+            "mkdir",
+            "mmap",
+            "mprotect",
+            "mremap",
+            "munmap",
+            "newfstatat",
+            "open",
+            "poll",
+            "pwrite64",
+            "pwritev",
+            "read",
+            "readv",
+            "recvfrom",
+            "recvmmsg",
+            "recvmsg",
+            "rt_sigaction",
+            "rt_sigprocmask",
+            "rt_sigqueueinfo",
+            "sched_yield",
+            "sendmmsg",
+            "sendmsg",
+            "sendto",
+            "set_robust_list",
+            "setsockopt",
+            "shutdown",
+            "socket",
+            "stat",
+            "statx",
+            "tkill",
+            "uname",
+            "unlink",
+            "write",
+            "writev"
+          ],
+          "mapping_status": "resolved"
+        }
+      },
+      "mapped_syscalls": [
+        "bind",
+        "brk",
+        "clock_getres",
+        "clock_gettime",
+        "close",
+        "connect",
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "fcntl",
+        "fstat",
+        "futex",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "getsockopt",
+        "gettimeofday",
+        "getuid",
+        "inotify_rm_watch",
+        "ioctl",
+        "kill",
+        "lseek",
+        "lstat",
+        "madvise",
+        "mkdir",
+        "mmap",
+        "mprotect",
+        "mremap",
+        "munmap",
+        "newfstatat",
+        "open",
+        "poll",
+        "pwrite64",
+        "pwritev",
+        "read",
+        "readv",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigqueueinfo",
+        "sched_yield",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "shutdown",
+        "socket",
+        "stat",
+        "statx",
+        "tkill",
+        "uname",
+        "unlink",
+        "write",
+        "writev"
+      ],
+      "allowed_syscalls": [
+        "bind",
+        "brk",
+        "clock_getres",
+        "clock_gettime",
+        "close",
+        "connect",
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "fcntl",
+        "fstat",
+        "futex",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "getsockopt",
+        "gettimeofday",
+        "getuid",
+        "inotify_rm_watch",
+        "ioctl",
+        "kill",
+        "lseek",
+        "lstat",
+        "madvise",
+        "mkdir",
+        "mmap",
+        "mprotect",
+        "mremap",
+        "munmap",
+        "newfstatat",
+        "open",
+        "poll",
+        "pwrite64",
+        "pwritev",
+        "read",
+        "readv",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigqueueinfo",
+        "sched_yield",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "shutdown",
+        "socket",
+        "stat",
+        "statx",
+        "tkill",
+        "uname",
+        "unlink",
+        "write",
+        "writev"
+      ],
+      "mapping_status": "resolved",
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
+    },
+    "q9": {
+      "cfg_node_id": 9,
+      "node_type": "CallExpression",
+      "location": {
+        "start": {
+          "line": 90,
+          "column": 8
+        },
+        "end": {
+          "line": 90,
+          "column": 31
+        }
+      },
+      "callee": "rmdirSync",
+      "object": "fs",
+      "parameters": [
+        {
+          "type": "Identifier",
+          "name": "directory",
+          "range": [
+            2774,
+            2783
+          ],
+          "loc": {
+            "start": {
+              "line": 90,
+              "column": 21
+            },
+            "end": {
+              "line": 90,
+              "column": 30
+            }
+          }
+        }
+      ],
+      "apis": [
+        "fs.rmdirSync"
+      ],
+      "api_extraction_status": "ast_scanned",
+      "api_resolutions": {
+        "fs.rmdirSync": {
+          "candidate": "fs.rmdirSync",
+          "mapping_key": "rmdirSync@fs",
+          "identity_status": "syntactic_unverified",
+          "native_bindings": {
+            "rmdir@fs": [
+              "bind",
+              "brk",
+              "clock_getres",
+              "clock_gettime",
+              "close",
+              "connect",
+              "epoll_ctl",
+              "epoll_pwait",
+              "epoll_wait",
+              "exit",
+              "exit_group",
+              "fcntl",
+              "fstat",
+              "futex",
+              "getpeername",
+              "getpid",
+              "getsockname",
+              "getsockopt",
+              "gettimeofday",
+              "getuid",
+              "inotify_rm_watch",
+              "ioctl",
+              "kill",
+              "lseek",
+              "lstat",
+              "madvise",
+              "mkdir",
+              "mmap",
+              "mprotect",
+              "mremap",
+              "munmap",
+              "newfstatat",
+              "open",
+              "poll",
+              "pwrite64",
+              "pwritev",
+              "read",
+              "readv",
+              "recvfrom",
+              "recvmmsg",
+              "recvmsg",
+              "rmdir",
+              "rt_sigaction",
+              "rt_sigprocmask",
+              "rt_sigqueueinfo",
+              "sched_yield",
+              "sendmmsg",
+              "sendmsg",
+              "sendto",
+              "set_robust_list",
+              "setsockopt",
+              "shutdown",
+              "socket",
+              "stat",
+              "statx",
+              "tkill",
+              "uname",
+              "unlink",
+              "write",
+              "writev"
+            ]
+          },
+          "missing_native_mappings": [],
+          "syscalls": [
+            "bind",
+            "brk",
+            "clock_getres",
+            "clock_gettime",
+            "close",
+            "connect",
+            "epoll_ctl",
+            "epoll_pwait",
+            "epoll_wait",
+            "exit",
+            "exit_group",
+            "fcntl",
+            "fstat",
+            "futex",
+            "getpeername",
+            "getpid",
+            "getsockname",
+            "getsockopt",
+            "gettimeofday",
+            "getuid",
+            "inotify_rm_watch",
+            "ioctl",
+            "kill",
+            "lseek",
+            "lstat",
+            "madvise",
+            "mkdir",
+            "mmap",
+            "mprotect",
+            "mremap",
+            "munmap",
+            "newfstatat",
+            "open",
+            "poll",
+            "pwrite64",
+            "pwritev",
+            "read",
+            "readv",
+            "recvfrom",
+            "recvmmsg",
+            "recvmsg",
+            "rmdir",
+            "rt_sigaction",
+            "rt_sigprocmask",
+            "rt_sigqueueinfo",
+            "sched_yield",
+            "sendmmsg",
+            "sendmsg",
+            "sendto",
+            "set_robust_list",
+            "setsockopt",
+            "shutdown",
+            "socket",
+            "stat",
+            "statx",
+            "tkill",
+            "uname",
+            "unlink",
+            "write",
+            "writev"
+          ],
+          "mapping_status": "resolved"
+        }
+      },
+      "mapped_syscalls": [
+        "bind",
+        "brk",
+        "clock_getres",
+        "clock_gettime",
+        "close",
+        "connect",
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "fcntl",
+        "fstat",
+        "futex",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "getsockopt",
+        "gettimeofday",
+        "getuid",
+        "inotify_rm_watch",
+        "ioctl",
+        "kill",
+        "lseek",
+        "lstat",
+        "madvise",
+        "mkdir",
+        "mmap",
+        "mprotect",
+        "mremap",
+        "munmap",
+        "newfstatat",
+        "open",
+        "poll",
+        "pwrite64",
+        "pwritev",
+        "read",
+        "readv",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "rmdir",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigqueueinfo",
+        "sched_yield",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "shutdown",
+        "socket",
+        "stat",
+        "statx",
+        "tkill",
+        "uname",
+        "unlink",
+        "write",
+        "writev"
+      ],
+      "allowed_syscalls": [
+        "bind",
+        "brk",
+        "clock_getres",
+        "clock_gettime",
+        "close",
+        "connect",
+        "epoll_ctl",
+        "epoll_pwait",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "fcntl",
+        "fstat",
+        "futex",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "getsockopt",
+        "gettimeofday",
+        "getuid",
+        "inotify_rm_watch",
+        "ioctl",
+        "kill",
+        "lseek",
+        "lstat",
+        "madvise",
+        "mkdir",
+        "mmap",
+        "mprotect",
+        "mremap",
+        "munmap",
+        "newfstatat",
+        "open",
+        "poll",
+        "pwrite64",
+        "pwritev",
+        "read",
+        "readv",
+        "recvfrom",
+        "recvmmsg",
+        "recvmsg",
+        "rmdir",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigqueueinfo",
+        "sched_yield",
+        "sendmmsg",
+        "sendmsg",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "shutdown",
+        "socket",
+        "stat",
+        "statx",
+        "tkill",
+        "uname",
+        "unlink",
+        "write",
+        "writev"
+      ],
+      "mapping_status": "resolved",
+      "terminal": false,
+      "state_class": "api_bearing",
+      "classification_confidence": "mapping_resolved",
+      "requires_baseline": true
+    },
+    "q10": {
+      "cfg_node_id": 10,
+      "node_type": "exit",
+      "location": null,
+      "callee": null,
+      "object": null,
+      "parameters": null,
+      "apis": [],
+      "api_extraction_status": "structural",
+      "api_resolutions": {},
+      "mapped_syscalls": [],
+      "allowed_syscalls": null,
+      "mapping_status": "no_candidate",
+      "terminal": true,
+      "state_class": "structural",
+      "classification_confidence": "structural",
+      "requires_baseline": true
+    }
+  },
+  "transitions": [
+    {
+      "from": "q0",
+      "event": "edge:0:1:0",
+      "to": "q1",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 0
+    },
+    {
+      "from": "q1",
+      "event": "edge:1:10:0",
+      "to": "q10",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 1
+    },
+    {
+      "from": "q1",
+      "event": "edge:1:2:0",
+      "to": "q2",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 2
+    },
+    {
+      "from": "q2",
+      "event": "edge:2:10:0",
+      "to": "q10",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 3
+    },
+    {
+      "from": "q2",
+      "event": "edge:2:3:0",
+      "to": "q3",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 4
+    },
+    {
+      "from": "q3",
+      "event": "edge:3:8:0",
+      "to": "q8",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 5
+    },
+    {
+      "from": "q3",
+      "event": "edge:3:4:0",
+      "to": "q4",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 6
+    },
+    {
+      "from": "q4",
+      "event": "edge:4:8:0",
+      "to": "q8",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 7
+    },
+    {
+      "from": "q4",
+      "event": "edge:4:5:0",
+      "to": "q5",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 8
+    },
+    {
+      "from": "q5",
+      "event": "edge:5:8:0",
+      "to": "q8",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 9
+    },
+    {
+      "from": "q5",
+      "event": "edge:5:6:0",
+      "to": "q6",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 10
+    },
+    {
+      "from": "q6",
+      "event": "edge:6:8:0",
+      "to": "q8",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 11
+    },
+    {
+      "from": "q6",
+      "event": "edge:6:7:0",
+      "to": "q7",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 12
+    },
+    {
+      "from": "q7",
+      "event": "edge:7:8:0",
+      "to": "q8",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 13
+    },
+    {
+      "from": "q8",
+      "event": "edge:8:10:0",
+      "to": "q10",
+      "cfg_edge_type": "exception",
+      "cfg_edge_index": 14
+    },
+    {
+      "from": "q8",
+      "event": "edge:8:9:0",
+      "to": "q9",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 15
+    },
+    {
+      "from": "q9",
+      "event": "edge:9:10:0",
+      "to": "q10",
+      "cfg_edge_type": "normal",
+      "cfg_edge_index": 16
+    }
+  ],
+  "metadata": {
+    "source_format": "source_to_apis/cfg.js",
+    "state_granularity": "CFG node (not necessarily basic block)",
+    "transition_semantics": "opaque CFG edge IDs; runtime instrumentation pending",
+    "automaton_status": "partial dfa",
+    "unreachable_states": [],
+    "syscall_policy_status": "mapping_evidence_only",
+    "mapping_summary": {
+      "resolved": 3,
+      "partial": 1,
+      "unresolved": 5,
+      "no_candidate": 2
+    },
+    "enforcement_ready": false,
+    "limitations": [
+      "API identities are syntactic and not yet verified",
+      "Mapping data has not been proven complete",
+      "Some runtime syscalls may occur outside mapped API calls",
+      "Async callbacks and worker-pool execution are not modeled",
+      "State transitions are not yet linked to runtime instrumentation"
+    ]
+  }
+}
